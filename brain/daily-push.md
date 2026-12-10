@@ -8,6 +8,13 @@ The "What works" section is updated by the Sunday review.
 - Audience: Indian students and young adults, 16-30
 - Language: simple English on screen; Hinglish allowed in titles
 - Promise: "Test your brain in 30 seconds"
+- Look: premium only (dark stage lights, gold type, prize ladder, heartbeat timer, English + Hindi). No plain text-card videos.
+
+## Formats (rotate, never one template every day)
+- Rs 1 Crore Challenge (template: premium): 3 questions climbing from Rs 10,000 to Rs 1 Crore
+- Guess the place: cinematic clip, then 4 options (to build)
+- 10 in 30 seconds: rapid-fire (to build)
+- Odd one out: 4 images, one doesn't belong (to build)
 
 ## Format (never change without approval)
 - 9:16, about 26 seconds, 3 questions per Short
@@ -31,6 +38,8 @@ The "What works" section is updated by the Sunday review.
 - Questions whose answer is disputed or changes often (current office-holders, prices, records that may be broken)
 - Copied questions, images or clips from other channels
 - Trick questions with two defensible answers
+- TV show names, logos, theme music, catchphrases or celebrity look-alikes
+- Music not from Epidemic Sound or the YouTube Audio Library
 
 ## Fact-check rule
 - Every answer needs a source link from an official site, an encyclopedia or a major news outlet
