@@ -26,7 +26,8 @@ const validate = (quiz, file) => {
   };
   if (!quiz.id || !/^[a-z0-9-]+$/.test(quiz.id)) fail('id must be lowercase letters, digits and dashes');
   if (file !== `${quiz.id}.json`) fail('file name must be <id>.json');
-  if (!quiz.hook || !quiz.topic || !quiz.endLine || !quiz.title) fail('missing hook, topic, endLine or title');
+  if (!quiz.hook || !quiz.endLine || !quiz.title) fail('missing hook, endLine or title');
+  if (quiz.template !== 'premium' && !quiz.topic) fail('missing topic');
   if (quiz.title.length > 100) fail('title over 100 characters');
   if (!Array.isArray(quiz.questions) || quiz.questions.length < 1 || quiz.questions.length > 5)
     fail('needs 1-5 questions');
@@ -35,6 +36,7 @@ const validate = (quiz, file) => {
     if (![0, 1, 2, 3].includes(q.answer)) fail(`question ${i + 1} answer must be 0-3`);
     if (!q.fact) fail(`question ${i + 1} needs a fact`);
     if (!q.source) fail(`question ${i + 1} needs a source link`);
+    if (quiz.template === 'premium' && !q.prize) fail(`question ${i + 1} needs a prize`);
   });
 };
 
