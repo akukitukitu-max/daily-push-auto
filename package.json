@@ -1,0 +1,25 @@
+{
+  "name": "daily-push-auto",
+  "version": "1.0.0",
+  "description": "The Daily Push quiz Shorts automation",
+  "scripts": {
+    "sounds": "bash scripts/make-sounds.sh",
+    "studio": "npm run sounds && remotion studio src/index.ts",
+    "render": "npm run sounds && node scripts/render-pending.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/noto-sans-devanagari": "^5.3.2",
+    "@fontsource/playfair-display": "^5.3.1",
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.549"
+  },
+  "private": true
+}

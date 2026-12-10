@@ -1,0 +1,56 @@
+name: Render quiz Shorts
+
+on:
+  push:
+    branches: [main]
+    paths: ['quizzes/pending/*.json']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install
+        run: npm install --no-audit --no-fund
+
+      - name: Install ffmpeg and make sounds
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && bash scripts/make-sounds.sh
+
+      - name: Render pending quizzes
+        run: node scripts/render-pending.mjs
+
+      - name: Quality check every frame and the audio level
+        run: pip install --quiet numpy && python3 scripts/check-frames.py out/*.mp4
+
+      - name: Publish each video as a release and move its quiz to done
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -e
+          if [ ! -f out/rendered.json ]; then echo "Nothing rendered"; exit 0; fi
+          for id in $(node -p "require('./out/rendered.json').map(r => r.id).join(' ')"); do
+            title=$(node -p "require('./out/$id.json').title")
+            gh release create "short-$id" "out/$id.mp4" "out/$id.json" \
+              --title "$title" --notes "Rendered quiz Short $id" || \
+            gh release upload "short-$id" "out/$id.mp4" "out/$id.json" --clobber
+            git mv "quizzes/pending/$id.json" "quizzes/done/$id.json" 2>/dev/null || true
+          done
+          git config user.name "daily-push-bot"
+          git config user.email "daily-push-bot@users.noreply.github.com"
+          git add quizzes
+          git diff --cached --quiet || git commit -m "Move rendered quizzes to done"
+          git push

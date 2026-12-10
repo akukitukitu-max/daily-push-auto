@@ -1,0 +1,32 @@
+{
+  "id": "sample",
+  "topic": "India GK Quiz",
+  "hook": "Only 3% get all 3 right",
+  "endLine": "Comment your score out of 3",
+  "title": "90% Indians fail Q3 😳 | India GK Quiz",
+  "description": "Can you get all 3? Comment your score! New quiz every day.\n\n#gkquiz #indiagk #quiz #shorts",
+  "tags": ["gk quiz", "india gk", "quiz", "general knowledge", "shorts"],
+  "questions": [
+    {
+      "q": "Which is the national aquatic animal of India?",
+      "options": ["Blue whale", "Gangetic dolphin", "Olive ridley turtle", "Gharial"],
+      "answer": 1,
+      "fact": "India named the Gangetic river dolphin its national aquatic animal in 2009.",
+      "source": "https://en.wikipedia.org/wiki/South_Asian_river_dolphin"
+    },
+    {
+      "q": "Which Indian state has the longest coastline?",
+      "options": ["Tamil Nadu", "Andhra Pradesh", "Gujarat", "Maharashtra"],
+      "answer": 2,
+      "fact": "Gujarat has the longest coastline of any Indian state, at about 1,600 km.",
+      "source": "https://en.wikipedia.org/wiki/Gujarat"
+    },
+    {
+      "q": "Who was the first Indian to win a Nobel Prize?",
+      "options": ["C. V. Raman", "Mother Teresa", "Rabindranath Tagore", "Amartya Sen"],
+      "answer": 2,
+      "fact": "Rabindranath Tagore won the Nobel Prize in Literature in 1913.",
+      "source": "https://www.nobelprize.org/prizes/literature/1913/tagore/facts/"
+    }
+  ]
+}

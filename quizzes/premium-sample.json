@@ -1,0 +1,40 @@
+{
+  "id": "premium-sample",
+  "template": "premium",
+  "hook": "Only 1% win ₹1\u00a0Crore",
+  "hookHi": "क्या आप जीत पाएंगे?",
+  "endLine": "Comment your prize money",
+  "endLineHi": "कमेंट में बताओ कितना जीते!",
+  "title": "Can you win ₹1 Crore? 💰 | 99% fail Q3",
+  "description": "3 questions. ₹1 Crore. Can you make it? Comment your prize money! New quiz every day.\n\n#gkquiz #quiz #generalknowledge #india #shorts",
+  "tags": ["gk quiz", "india gk", "quiz", "general knowledge", "crorepati quiz", "shorts"],
+  "questions": [
+    {
+      "prize": "₹10,000",
+      "q": "Which planet is known as the Red Planet?",
+      "qHi": "किस ग्रह को लाल ग्रह कहा जाता है?",
+      "options": ["Venus", "Mars", "Jupiter", "Mercury"],
+      "answer": 1,
+      "fact": "Iron oxide (rust) in its soil gives Mars its red colour.",
+      "source": "https://science.nasa.gov/mars/facts/"
+    },
+    {
+      "prize": "₹10 Lakh",
+      "q": "Which Indian state has the longest coastline?",
+      "qHi": "भारत के किस राज्य की तटरेखा सबसे लंबी है?",
+      "options": ["Tamil Nadu", "Andhra Pradesh", "Gujarat", "Maharashtra"],
+      "answer": 2,
+      "fact": "Gujarat's coastline runs about 1,600 km, the longest of any Indian state.",
+      "source": "https://en.wikipedia.org/wiki/Gujarat"
+    },
+    {
+      "prize": "₹1 Crore",
+      "q": "Who was the first Indian to win a Nobel Prize?",
+      "qHi": "नोबेल पुरस्कार जीतने वाले पहले भारतीय कौन थे?",
+      "options": ["C. V. Raman", "Mother Teresa", "R. Tagore", "Amartya Sen"],
+      "answer": 2,
+      "fact": "Rabindranath Tagore won the Nobel Prize in Literature in 1913.",
+      "source": "https://www.nobelprize.org/prizes/literature/1913/tagore/facts/"
+    }
+  ]
+}
