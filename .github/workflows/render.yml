@@ -1,4 +1,4 @@
-name: Render quiz Shorts
+name: Render Shorts
 
 on:
   push:
@@ -30,6 +30,19 @@ jobs:
       - name: Install ffmpeg and make sounds
         run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && bash scripts/make-sounds.sh
 
+      - name: Download licensed music and sound effects
+        run: bash scripts/fetch-assets.sh
+
+      - name: Generate AI images and narration for stories (Gemini)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if grep -lq '"template": "story"' quizzes/pending/*.json 2>/dev/null; then
+            pip install --quiet google-genai && python3 scripts/gen_story_assets.py
+          else
+            echo "No stories pending"
+          fi
+
       - name: Render pending quizzes
         run: node scripts/render-pending.mjs
 
@@ -44,9 +57,10 @@ jobs:
           if [ ! -f out/rendered.json ]; then echo "Nothing rendered"; exit 0; fi
           for id in $(node -p "require('./out/rendered.json').map(r => r.id).join(' ')"); do
             title=$(node -p "require('./out/$id.json').title")
-            gh release create "short-$id" "out/$id.mp4" "out/$id.json" \
+            extra=""; [ -d "public/gen/$id" ] && (cd public/gen/$id && zip -qr ../../../out/$id-assets.zip .) && extra="out/$id-assets.zip"
+            gh release create "short-$id" "out/$id.mp4" "out/$id.json" $extra \
               --title "$title" --notes "Rendered quiz Short $id" || \
-            gh release upload "short-$id" "out/$id.mp4" "out/$id.json" --clobber
+            gh release upload "short-$id" "out/$id.mp4" "out/$id.json" $extra --clobber
             git mv "quizzes/pending/$id.json" "quizzes/done/$id.json" 2>/dev/null || true
           done
           git config user.name "daily-push-bot"

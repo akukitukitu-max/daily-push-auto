@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-12-story-iron-pillar",
+  "template": "story",
+  "series": "SECRETS OF ANCIENT INDIA",
+  "voice": "Charon",
+  "voiceStyle": "deep, dramatic documentary narrator; suspenseful and gripping, with confident measured pacing and a slight pause before key facts",
+  "music": "music/cinematic-188.mp3",
+  "musicStart": 18,
+  "musicVolume": 0.26,
+  "title": "This 1,600-year-old pillar refuses to rust 🤯 #shorts",
+  "description": "The Iron Pillar of Delhi has stood for about 1,600 years and has barely rusted. Here's the science behind it.\n\nFollow for more secrets of ancient India.\n\nVisuals: AI-generated illustrations. Music: Mixkit.\n\n#ancientindia #history #facts #india #shorts",
+  "tags": ["iron pillar delhi", "ancient india", "history facts", "india facts", "shorts"],
+  "aiDisclosure": true,
+  "scenes": [
+    {
+      "narration": "This iron pillar in Delhi is over sixteen hundred years old... and it has barely rusted.",
+      "imagePrompt": "The ancient Iron Pillar of Delhi standing in the Qutub Minar complex courtyard at golden sunrise, low-angle hero shot, warm light rays, ancient sandstone ruins behind",
+      "source": "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi"
+    },
+    {
+      "narration": "It stands over seven metres tall and weighs more than six tonnes.",
+      "imagePrompt": "Close low-angle view looking up along a tall dark ancient iron pillar against a dramatic sky, tiny tourists at its base for scale"
+    },
+    {
+      "narration": "Leave iron in the rain, and it starts to rust within days. So how has this survived sixteen centuries of monsoons?",
+      "imagePrompt": "Heavy monsoon rain pouring over an ancient iron pillar in an old Indian courtyard, dark storm clouds, rain streaks lit by lightning, moody cinematic"
+    },
+    {
+      "narration": "In the late 1990s, scientists at IIT Kanpur finally cracked the mystery.",
+      "imagePrompt": "Indian metallurgist scientists in a modern laboratory examining a small sample of ancient iron under a microscope, blue lab light, focused expressions"
+    },
+    {
+      "narration": "The ancient iron holds unusually high phosphorus. Over time, it formed a thin protective layer that keeps rust away.",
+      "imagePrompt": "Extreme macro close-up of an ancient iron surface with a thin shimmering protective film, glowing particles, scientific visualization style but photoreal"
+    },
+    {
+      "narration": "Gupta-era smiths made rust-resistant iron, centuries before modern metallurgy.",
+      "imagePrompt": "Ancient Indian blacksmiths forging glowing iron in a torch-lit workshop around 400 CE, sparks flying, sweat and firelight, epic cinematic"
+    },
+    {
+      "narration": "Follow for more secrets of ancient India.",
+      "imagePrompt": "Silhouette of the ancient Iron Pillar of Delhi at dusk with a vast orange and purple sky, birds flying, majestic wide shot"
+    }
+  ]
+}

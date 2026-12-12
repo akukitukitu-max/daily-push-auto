@@ -1,0 +1,30 @@
+{
+  "id": "guess-country-sample",
+  "template": "guess-country",
+  "hookTop": "ONLY 1% CAN NAME",
+  "hookBig": "ALL 6 COUNTRIES",
+  "hookHi": "सिर्फ 1% लोग सभी 6 देश पहचान पाते हैं",
+  "question": "Which country is this?",
+  "questionHi": "ये कौन सा देश है?",
+  "music": "music/trap-404.mp3",
+  "musicStart": 9.6,
+  "bpm": 100,
+  "endLine": "COMMENT YOUR SCORE",
+  "title": "Only 1% can name all 6 countries 🌍 | Guess the Country",
+  "description": "Guess the country from the landmark! How many did you get? Comment your score 👇\nNew quiz every day.\n\nFootage: Pexels (kabita Darlami, alleksana, Athena Sandrini, Imani Williams, Saban Cifcibasi, Sefa Demirtaş). Music: Mixkit.\n\n#guessthecountry #geography #quiz #gk #shorts",
+  "tags": ["guess the country", "geography quiz", "gk quiz", "travel quiz", "shorts"],
+  "rounds": [
+    { "clip": "clips/taj.mp4", "clipStart": 4, "options": ["India", "Pakistan", "Bangladesh"], "answer": 0, "answerHi": "भारत", "place": "Taj Mahal", "fact": "Built by Shah Jahan for Mumtaz Mahal", "level": "EASY",
+      "clipUrl": "https://videos.pexels.com/video-files/16577288/16577288-hd_1080_1920_30fps.mp4", "source": "https://whc.unesco.org/en/list/252/" },
+    { "clip": "clips/santorini.mp4", "clipStart": 0, "options": ["Italy", "Greece", "Spain"], "answer": 1, "answerHi": "ग्रीस", "place": "Santorini", "fact": "A volcanic island in the Aegean Sea", "level": "EASY",
+      "clipUrl": "https://videos.pexels.com/video-files/10748209/10748209-hd_1080_1920_30fps.mp4", "source": "https://en.wikipedia.org/wiki/Santorini" },
+    { "clip": "clips/christ.mp4", "clipStart": 2, "options": ["Portugal", "Mexico", "Brazil"], "answer": 2, "answerHi": "ब्राज़ील", "place": "Christ the Redeemer", "fact": "A 30-metre statue above Rio de Janeiro", "level": "MEDIUM",
+      "clipUrl": "https://videos.pexels.com/video-files/2829276/2829276-hd_1080_1920_24fps.mp4", "source": "https://en.wikipedia.org/wiki/Christ_the_Redeemer_(statue)" },
+    { "clip": "clips/machu.mp4", "clipStart": 0, "options": ["Peru", "Chile", "Bolivia"], "answer": 0, "answerHi": "पेरू", "place": "Machu Picchu", "fact": "A 15th-century Inca citadel in the Andes", "level": "MEDIUM",
+      "clipUrl": "https://videos.pexels.com/video-files/5904599/5904599-hd_1080_1920_30fps.mp4", "source": "https://whc.unesco.org/en/list/274/" },
+    { "clip": "clips/cappadocia.mp4", "clipStart": 5, "options": ["Iran", "Turkey", "Egypt"], "answer": 1, "answerHi": "तुर्की", "place": "Cappadocia", "fact": "Famous for sunrise hot-air balloon rides", "level": "HARD",
+      "clipUrl": "https://videos.pexels.com/video-files/15173032/15173032-hd_1080_1920_60fps.mp4", "source": "https://en.wikipedia.org/wiki/Cappadocia" },
+    { "clip": "clips/petra.mp4", "clipStart": 3, "options": ["Egypt", "Saudi Arabia", "Jordan"], "answer": 2, "answerHi": "जॉर्डन", "place": "Petra", "fact": "A city carved into rose-red rock", "level": "EXPERT",
+      "clipUrl": "https://videos.pexels.com/video-files/35225085/14923755_1080_1920_30fps.mp4", "source": "https://whc.unesco.org/en/list/326/" }
+  ]
+}

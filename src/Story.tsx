@@ -1,0 +1,174 @@
+import React from 'react';
+import {
+  AbsoluteFill,
+  Audio,
+  Img,
+  Sequence,
+  interpolate,
+  spring,
+  staticFile,
+  useCurrentFrame,
+  useVideoConfig,
+} from 'remotion';
+import '@fontsource/inter/800.css';
+import '@fontsource/inter/900.css';
+
+export type StoryScene = {
+  narration: string;
+  imagePrompt?: string;
+  image?: string; // resolved: file in public/
+  audio?: string; // resolved: file in public/
+  duration?: number; // resolved: seconds of narration audio
+};
+
+export type StoryProps = {
+  series: string; // e.g. "SECRETS OF ANCIENT INDIA"
+  scenes: StoryScene[];
+  music: string;
+  musicStart: number;
+  musicVolume?: number;
+};
+
+export const ST_FPS = 30;
+const PAD = 0.35; // seconds of air after each line
+export const sceneFrames = (s: StoryScene) => Math.round(((s.duration ?? 3) + PAD) * ST_FPS);
+export const storyDuration = (p: StoryProps) => p.scenes.reduce((a, s) => a + sceneFrames(s), 0) + 15;
+
+const Y = '#FFD400';
+const sans = "'Inter', sans-serif";
+
+/* word timing spread across the line by length */
+const wordTimes = (text: string, seconds: number) => {
+  const words = text.split(/\s+/).filter(Boolean);
+  const weights = words.map((w) => w.replace(/[^\w]/g, '').length + 2);
+  const total = weights.reduce((a, b) => a + b, 0);
+  let t = 0.08;
+  const usable = Math.max(0.5, seconds - 0.12);
+  return words.map((w, i) => {
+    const start = t;
+    t += (weights[i] / total) * usable;
+    return { w, start, end: t };
+  });
+};
+
+const Captions: React.FC<{ text: string; seconds: number }> = ({ text, seconds }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const now = f / fps;
+  const words = wordTimes(text, seconds);
+  // show in chunks of up to 3 words
+  const chunks: (typeof words)[] = [];
+  for (let i = 0; i < words.length; i += 3) chunks.push(words.slice(i, i + 3));
+  const active = chunks.findIndex((c) => now >= c[0].start && now < c[c.length - 1].end + 0.05);
+  const chunk = chunks[active === -1 ? (now < words[0].start ? 0 : chunks.length - 1) : active];
+  const chunkStartF = Math.round(chunk[0].start * fps);
+  const pop = spring({ frame: f - chunkStartF, fps, config: { damping: 12, stiffness: 260 } });
+  return (
+    <div style={{ position: 'absolute', top: 1120, left: 50, right: 50, display: 'flex', justifyContent: 'center', flexWrap: 'wrap', gap: '6px 22px', transform: `scale(${0.85 + 0.15 * pop})` }}>
+      {chunk.map((w, i) => {
+        const on = now >= w.start;
+        const current = on && now < w.end;
+        return (
+          <span
+            key={i}
+            style={{
+              fontFamily: sans,
+              fontWeight: 900,
+              fontSize: 92,
+              lineHeight: 1.1,
+              textTransform: 'uppercase',
+              color: current ? Y : '#fff',
+              opacity: on ? 1 : 0.45,
+              textShadow:
+                '3px 3px 0 #000, -3px 3px 0 #000, 3px -3px 0 #000, -3px -3px 0 #000, 0 4px 0 #000, 0 -4px 0 #000, 4px 0 0 #000, -4px 0 0 #000, 0 10px 28px rgba(0,0,0,0.7)',
+              transform: current ? 'scale(1.06)' : 'scale(1)',
+            }}
+          >
+            {w.w}
+          </span>
+        );
+      })}
+    </div>
+  );
+};
+
+const KenBurns: React.FC<{ src: string; frames: number; i: number }> = ({ src, frames, i }) => {
+  const f = useCurrentFrame();
+  const t = interpolate(f, [0, frames], [0, 1], { extrapolateRight: 'clamp' });
+  const zoomIn = i % 2 === 0;
+  const s = zoomIn ? 1.08 + 0.14 * t : 1.22 - 0.14 * t;
+  const dx = (i % 3 === 0 ? -1 : i % 3 === 1 ? 1 : 0) * 30 * (t - 0.5);
+  const dy = (i % 2 === 0 ? 1 : -1) * 22 * (t - 0.5);
+  return (
+    <AbsoluteFill style={{ overflow: 'hidden', background: '#000' }}>
+      <Img src={staticFile(src)} style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `translate(${dx}px, ${dy}px) scale(${s})` }} />
+    </AbsoluteFill>
+  );
+};
+
+const LightLeak: React.FC<{ frames: number }> = ({ frames }) => {
+  const f = useCurrentFrame();
+  const o = interpolate(f, [0, 3, frames], [0, 0.75, 0], { extrapolateRight: 'clamp' });
+  const x = interpolate(f, [0, frames], [-20, 120]);
+  return (
+    <AbsoluteFill
+      style={{
+        pointerEvents: 'none',
+        opacity: o,
+        mixBlendMode: 'screen',
+        background: `radial-gradient(ellipse 60% 45% at ${x}% 35%, rgba(255,170,60,0.95), rgba(255,90,30,0.4) 45%, rgba(0,0,0,0) 70%)`,
+      }}
+    />
+  );
+};
+
+export const Story: React.FC<StoryProps> = (p) => {
+  const total = storyDuration(p);
+  let at = 0;
+  const starts = p.scenes.map((s) => {
+    const st = at;
+    at += sceneFrames(s);
+    return st;
+  });
+  return (
+    <AbsoluteFill style={{ background: '#000' }}>
+      {p.scenes.map((s, i) => {
+        const frames = sceneFrames(s) + (i === p.scenes.length - 1 ? 15 : 0);
+        return (
+          <Sequence key={i} from={starts[i]} durationInFrames={frames}>
+            <KenBurns src={s.image!} frames={frames} i={i} />
+            <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 25%, rgba(0,0,0,0) 50%, rgba(0,0,0,0.65) 100%)' }} />
+            <AbsoluteFill style={{ boxShadow: 'inset 0 0 220px 60px rgba(0,0,0,0.7)' }} />
+            <Captions text={s.narration} seconds={s.duration ?? 3} />
+            {i > 0 ? <LightLeak frames={10} /> : null}
+            <Audio src={staticFile(s.audio!)} volume={1} />
+            {i > 0 ? <Audio src={staticFile('sfx/whoosh.mp3')} startFrom={4} volume={0.45} /> : null}
+          </Sequence>
+        );
+      })}
+      {/* series tag */}
+      <div style={{ position: 'absolute', top: 120, width: '100%', textAlign: 'center' }}>
+        <span
+          style={{
+            fontFamily: sans,
+            fontWeight: 900,
+            fontSize: 30,
+            letterSpacing: 6,
+            color: '#fff',
+            padding: '10px 22px',
+            background: 'rgba(0,0,0,0.45)',
+            borderLeft: `6px solid ${Y}`,
+          }}
+        >
+          {p.series}
+        </span>
+      </div>
+      <Audio src={staticFile('sfx/impact.mp3')} startFrom={4} volume={0.7} />
+      <Audio
+        src={staticFile(p.music)}
+        startFrom={Math.round(p.musicStart * ST_FPS)}
+        volume={(fr) => interpolate(fr, [0, 10, total - 20, total], [0, p.musicVolume ?? 0.28, p.musicVolume ?? 0.28, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })}
+      />
+    </AbsoluteFill>
+  );
+};
