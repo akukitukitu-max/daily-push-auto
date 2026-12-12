@@ -29,7 +29,7 @@ const validate = (quiz, file) => {
     if (!quiz.title || quiz.title.length > 100) fail('title missing or over 100 characters');
     if (!Array.isArray(quiz.scenes) || quiz.scenes.length < 3 || quiz.scenes.length > 12) fail('needs 3-12 scenes');
     quiz.scenes.forEach((s, i) => {
-      if (!s.narration || !s.image || !s.audio || !s.duration) fail(`scene ${i + 1} missing narration, image, audio or duration (run gen_story_assets.py)`);
+      if (!s.narration || !(s.image || s.clip) || !s.audio || !s.duration) fail(`scene ${i + 1} missing narration, picture, audio or duration`);
     });
     return;
   }

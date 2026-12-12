@@ -1,6 +1,7 @@
 import React from 'react';
 import {
   AbsoluteFill,
+  OffthreadVideo,
   Audio,
   Img,
   Sequence,
@@ -16,7 +17,10 @@ import '@fontsource/inter/900.css';
 export type StoryScene = {
   narration: string;
   imagePrompt?: string;
-  image?: string; // resolved: file in public/
+  image?: string; // resolved: file in public/ (Gemini route)
+  clip?: string; // resolved: video file in public/ (free route)
+  clipStart?: number; // seconds into the clip
+  words?: { w: string; start: number; end: number }[]; // real word timings
   audio?: string; // resolved: file in public/
   duration?: number; // resolved: seconds of narration audio
 };
@@ -51,11 +55,11 @@ const wordTimes = (text: string, seconds: number) => {
   });
 };
 
-const Captions: React.FC<{ text: string; seconds: number }> = ({ text, seconds }) => {
+const Captions: React.FC<{ text: string; seconds: number; timed?: { w: string; start: number; end: number }[] }> = ({ text, seconds, timed }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const now = f / fps;
-  const words = wordTimes(text, seconds);
+  const words = timed && timed.length ? timed : wordTimes(text, seconds);
   // show in chunks of up to 3 words
   const chunks: (typeof words)[] = [];
   for (let i = 0; i < words.length; i += 3) chunks.push(words.slice(i, i + 3));
@@ -106,6 +110,22 @@ const KenBurns: React.FC<{ src: string; frames: number; i: number }> = ({ src, f
   );
 };
 
+const Footage: React.FC<{ src: string; start: number; frames: number; i: number }> = ({ src, start, frames, i }) => {
+  const f = useCurrentFrame();
+  const t = interpolate(f, [0, frames], [0, 1], { extrapolateRight: 'clamp' });
+  const s = i % 2 === 0 ? 1.04 + 0.08 * t : 1.12 - 0.08 * t;
+  return (
+    <AbsoluteFill style={{ overflow: 'hidden', background: '#000' }}>
+      <OffthreadVideo
+        src={staticFile(src)}
+        startFrom={Math.round(start * ST_FPS)}
+        muted
+        style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${s})`, filter: 'saturate(1.15) contrast(1.08)' }}
+      />
+    </AbsoluteFill>
+  );
+};
+
 const LightLeak: React.FC<{ frames: number }> = ({ frames }) => {
   const f = useCurrentFrame();
   const o = interpolate(f, [0, 3, frames], [0, 0.75, 0], { extrapolateRight: 'clamp' });
@@ -136,10 +156,10 @@ export const Story: React.FC<StoryProps> = (p) => {
         const frames = sceneFrames(s) + (i === p.scenes.length - 1 ? 15 : 0);
         return (
           <Sequence key={i} from={starts[i]} durationInFrames={frames}>
-            <KenBurns src={s.image!} frames={frames} i={i} />
+            {s.clip ? <Footage src={s.clip} start={s.clipStart ?? 0} frames={frames} i={i} /> : <KenBurns src={s.image!} frames={frames} i={i} />}
             <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 25%, rgba(0,0,0,0) 50%, rgba(0,0,0,0.65) 100%)' }} />
             <AbsoluteFill style={{ boxShadow: 'inset 0 0 220px 60px rgba(0,0,0,0.7)' }} />
-            <Captions text={s.narration} seconds={s.duration ?? 3} />
+            <Captions text={s.narration} seconds={s.duration ?? 3} timed={s.words} />
             {i > 0 ? <LightLeak frames={10} /> : null}
             <Audio src={staticFile(s.audio!)} volume={1} />
             {i > 0 ? <Audio src={staticFile('sfx/whoosh.mp3')} startFrom={4} volume={0.45} /> : null}

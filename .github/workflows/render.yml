@@ -33,14 +33,23 @@ jobs:
       - name: Download licensed music and sound effects
         run: bash scripts/fetch-assets.sh
 
-      - name: Generate AI images and narration for stories (Gemini)
+      - name: Free route stories (Kokoro voice + Pexels clips)
+        run: |
+          if grep -lq '"engine": "free"' quizzes/pending/*.json 2>/dev/null; then
+            sudo apt-get install -y -qq espeak-ng
+            pip install --quiet kokoro soundfile numpy && python3 scripts/gen_story_free.py
+          else
+            echo "No free-route stories pending"
+          fi
+
+      - name: Gemini route stories (AI images + Gemini voice)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          if grep -lq '"template": "story"' quizzes/pending/*.json 2>/dev/null; then
+          if grep -l '"template": "story"' quizzes/pending/*.json 2>/dev/null | xargs -r grep -L '"engine": "free"' | grep -q .; then
             pip install --quiet google-genai && python3 scripts/gen_story_assets.py
           else
-            echo "No stories pending"
+            echo "No Gemini stories pending"
           fi
 
       - name: Render pending quizzes

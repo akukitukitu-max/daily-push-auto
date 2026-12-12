@@ -1,0 +1,64 @@
+{
+  "id": "2026-12-12-iron-pillar-free",
+  "template": "story",
+  "engine": "free",
+  "series": "SECRETS OF ANCIENT INDIA",
+  "voice": "am_michael",
+  "speed": 0.95,
+  "music": "music/cinematic-188.mp3",
+  "musicStart": 18,
+  "musicVolume": 0.24,
+  "title": "This 1,600-year-old pillar refuses to rust 🤯 #shorts",
+  "description": "The Iron Pillar of Delhi has stood for about 1,600 years and has barely rusted. Here's the science behind it.\n\nFollow for more secrets of ancient India.\n\nFootage: Pexels. Music: Mixkit.\n\n#ancientindia #history #facts #india #shorts",
+  "tags": [
+    "iron pillar delhi",
+    "ancient india",
+    "history facts",
+    "india facts",
+    "shorts"
+  ],
+  "aiDisclosure": false,
+  "scenes": [
+    {
+      "narration": "This iron pillar in Delhi is over sixteen hundred years old. And it has barely rusted.",
+      "clipUrl": "https://videos.pexels.com/video-files/34416409/14579777_1080_1920_30fps.mp4",
+      "clipStart": 0,
+      "source": "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi"
+    },
+    {
+      "narration": "It stands over seven metres tall, and weighs more than six tonnes.",
+      "clipUrl": "https://videos.pexels.com/video-files/34416409/14579777_1080_1920_30fps.mp4",
+      "clipStart": 6
+    },
+    {
+      "narration": "Leave ordinary iron out in the rain, and rust starts eating it within days.",
+      "clipUrl": "https://videos.pexels.com/video-files/7829853/7829853-hd_1080_1920_30fps.mp4",
+      "clipStart": 3
+    },
+    {
+      "narration": "So how has this pillar survived sixteen centuries of monsoons?",
+      "clipUrl": "https://videos.pexels.com/video-files/19072635/19072635-hd_1080_1920_30fps.mp4",
+      "clipStart": 5
+    },
+    {
+      "narration": "In the early two thousands, scientists at I I T Kanpur cracked the mystery.",
+      "clipUrl": "https://videos.pexels.com/video-files/8771135/8771135-hd_1080_2048_25fps.mp4",
+      "clipStart": 1
+    },
+    {
+      "narration": "The ancient iron is unusually rich in phosphorus. Over time, it formed a thin shield that keeps rust away.",
+      "clipUrl": "https://videos.pexels.com/video-files/34416409/14579777_1080_1920_30fps.mp4",
+      "clipStart": 9
+    },
+    {
+      "narration": "Gupta era smiths made rust-proof iron, centuries before modern metallurgy.",
+      "clipUrl": "https://videos.pexels.com/video-files/5846395/5846395-hd_1080_1920_25fps.mp4",
+      "clipStart": 2
+    },
+    {
+      "narration": "Follow for more secrets of ancient India.",
+      "clipUrl": "https://videos.pexels.com/video-files/34416448/14579877_1080_1920_30fps.mp4",
+      "clipStart": 2
+    }
+  ]
+}
