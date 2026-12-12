@@ -22,6 +22,8 @@ def retry(fn, tries=4):
         try:
             return fn()
         except Exception as e:  # noqa: BLE001
+            if '402' in str(e) or 'payment_required' in str(e):
+                raise SystemExit('Gemini billing: the API key\'s project has no usable credits (402). Nothing was charged.')
             if k == tries - 1:
                 raise
             wait = 5 * (k + 1)
