@@ -1,0 +1,100 @@
+{
+  "template": "story",
+  "engine": "free",
+  "voice": "bm_george",
+  "speed": 1.12,
+  "cta": "COMMENT \"DONE\"",
+  "grain": true,
+  "musicVolume": 0.15,
+  "aiDisclosure": false,
+  "id": "2026-12-15-day2-20-20-20-v2",
+  "series": "YOU'RE IGNORING THIS",
+  "day": 2,
+  "hookTitle": "Your eyes need THIS",
+  "hookHi": "THIS",
+  "music": "music/light-1167.mp3",
+  "musicStart": 2,
+  "title": "Do this every 20 minutes if you use a screen 👀 #shorts",
+  "description": "Staring at screens cuts your blink rate by a third to a half, which dries out your eyes. Eye doctors recommend the 20-20-20 rule: every 20 minutes, look at something 20 feet away for 20 seconds.\n\nSource: American Academy of Ophthalmology (aao.org).\n\nDay 2 of The Daily Push: one small habit a day.\n\nFootage: Pexels. Music: Mixkit.\n\n#dailyhabits #eyes #screentime #healthtips #shorts",
+  "tags": [
+    "20 20 20 rule",
+    "eye strain",
+    "screen time",
+    "daily habits",
+    "health tips",
+    "shorts"
+  ],
+  "sources": [
+    "https://www.aao.org/eye-health/tips-prevention/computer-usage"
+  ],
+  "scenes": [
+    {
+      "narration": "Right now, you're blinking about half as much as you should.",
+      "shot": "Faces lit blue by screens in the dark",
+      "search": "phone at night bed",
+      "clipUrl": "https://videos.pexels.com/video-files/7351362/7351362-uhd_1440_2732_25fps.mp4",
+      "clipId": "7351362",
+      "clipStart": 1
+    },
+    {
+      "narration": "Screens make us blink less.",
+      "shot": "Extreme close-up of an eye",
+      "search": "eye blinking close up",
+      "clipUrl": "https://videos.pexels.com/video-files/20042308/20042308-uhd_1440_2560_30fps.mp4",
+      "clipId": "20042308",
+      "clipStart": 0.5
+    },
+    {
+      "narration": "So your eyes dry out, burn, and get tired.",
+      "shot": "Tired person rubbing eyes",
+      "search": "tired eyes computer",
+      "clipUrl": "https://videos.pexels.com/video-files/5528012/5528012-uhd_1440_2560_25fps.mp4",
+      "clipId": "5528012",
+      "clipStart": 0.5
+    },
+    {
+      "narration": "Eye doctors have a fix. The twenty, twenty, twenty rule.",
+      "shot": "Person working at a laptop",
+      "search": "working on laptop office",
+      "clipUrl": "https://videos.pexels.com/video-files/12894331/12894331-uhd_1440_2560_24fps.mp4",
+      "clipId": "12894331",
+      "clipStart": 1,
+      "callout": "20 · 20 · 20"
+    },
+    {
+      "narration": "Every twenty minutes,",
+      "shot": "Wall clock, second hand moving",
+      "search": "clock ticking",
+      "clipUrl": "https://videos.pexels.com/video-files/31423053/13404326_1440_2560_30fps.mp4",
+      "clipId": "31423053",
+      "clipStart": 1,
+      "callout": "EVERY 20 MIN"
+    },
+    {
+      "narration": "look at something twenty feet away,",
+      "shot": "Woman gazing out of a window",
+      "search": "looking out window",
+      "clipUrl": "https://videos.pexels.com/video-files/6342294/6342294-uhd_1440_2560_24fps.mp4",
+      "clipId": "6342294",
+      "clipStart": 1,
+      "callout": "20 FEET AWAY"
+    },
+    {
+      "narration": "for twenty seconds.",
+      "shot": "Man looking out at a green field",
+      "search": "looking out window",
+      "clipUrl": "https://videos.pexels.com/video-files/37395871/15838659_1440_2560_60fps.mp4",
+      "clipId": "37395871",
+      "clipStart": 1,
+      "callout": "20 SECONDS"
+    },
+    {
+      "narration": "Comment done if your eyes needed this.",
+      "shot": "Woman relaxing by a window",
+      "search": "looking out window",
+      "clipUrl": "https://videos.pexels.com/video-files/5199733/5199733-uhd_1440_2560_25fps.mp4",
+      "clipId": "5199733",
+      "clipStart": 1
+    }
+  ]
+}

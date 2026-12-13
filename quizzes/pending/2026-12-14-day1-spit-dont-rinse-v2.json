@@ -1,0 +1,91 @@
+{
+  "template": "story",
+  "engine": "free",
+  "voice": "bm_george",
+  "speed": 1.12,
+  "cta": "COMMENT \"DONE\"",
+  "grain": true,
+  "musicVolume": 0.15,
+  "aiDisclosure": false,
+  "id": "2026-12-14-day1-spit-dont-rinse-v2",
+  "series": "NOBODY TOLD YOU THIS",
+  "day": 1,
+  "hookTitle": "You're brushing WRONG",
+  "hookHi": "WRONG",
+  "music": "music/warm-862.mp3",
+  "musicStart": 6,
+  "title": "You've been brushing wrong your whole life 🦷 #shorts",
+  "description": "Don't rinse with water right after brushing. The NHS says rinsing washes away the concentrated fluoride your toothpaste leaves on your teeth. Spit out the extra paste and leave the rest on.\n\nSource: NHS, How to keep your teeth clean (nhs.uk).\n\nDay 1 of The Daily Push: one small habit a day.\n\nFootage: Pexels. Music: Mixkit.\n\n#dailyhabits #teeth #healthtips #selfimprovement #shorts",
+  "tags": [
+    "daily habits",
+    "teeth",
+    "brushing",
+    "health tips",
+    "self improvement",
+    "shorts"
+  ],
+  "sources": [
+    "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/"
+  ],
+  "scenes": [
+    {
+      "narration": "You've been brushing wrong your whole life.",
+      "shot": "Close-up: person brushing, looking at camera",
+      "search": "brushing teeth",
+      "clipUrl": "https://videos.pexels.com/video-files/7593920/7593920-uhd_1440_2560_24fps.mp4",
+      "clipId": "7593920",
+      "clipStart": 1
+    },
+    {
+      "narration": "Not the brushing. The rinse after.",
+      "shot": "Tap running into a sink",
+      "search": "rinsing mouth",
+      "clipUrl": "https://videos.pexels.com/video-files/6004996/6004996-hd_1080_1920_30fps.mp4",
+      "clipId": "6004996",
+      "clipStart": 0.5
+    },
+    {
+      "narration": "Water washes off the fluoride your toothpaste just left behind.",
+      "shot": "Macro: toothpaste squeezed onto brush",
+      "search": "toothpaste",
+      "clipUrl": "https://videos.pexels.com/video-files/7593908/7593908-uhd_1440_2560_24fps.mp4",
+      "clipId": "7593908",
+      "clipStart": 0.5,
+      "callout": "FLUORIDE GONE"
+    },
+    {
+      "narration": "And that fluoride is what protects your teeth from decay.",
+      "shot": "Dentist holding a teeth model",
+      "search": "smile teeth",
+      "clipUrl": "https://videos.pexels.com/video-files/6630297/6630297-uhd_1440_2732_25fps.mp4",
+      "clipId": "6630297",
+      "clipStart": 1
+    },
+    {
+      "narration": "So spit out the extra. Don't rinse.",
+      "shot": "Person leaning over sink to spit",
+      "search": "spitting sink",
+      "clipUrl": "https://videos.pexels.com/video-files/7593911/7593911-uhd_1440_2560_24fps.mp4",
+      "clipId": "7593911",
+      "clipStart": 0.5,
+      "callout": "SPIT. DON'T RINSE."
+    },
+    {
+      "narration": "Even the UK's NHS says so.",
+      "shot": "Man brushing calmly, eyes closed",
+      "search": "brushing teeth",
+      "clipUrl": "https://videos.pexels.com/video-files/6762988/6762988-uhd_1440_2560_25fps.mp4",
+      "clipId": "6762988",
+      "clipStart": 1,
+      "callout": "NHS ADVICE"
+    },
+    {
+      "narration": "Try it tonight, and comment done.",
+      "shot": "Happy person smiling at their teeth",
+      "search": "smile teeth",
+      "clipUrl": "https://videos.pexels.com/video-files/33375889/14209835_1440_2560_30fps.mp4",
+      "clipId": "33375889",
+      "clipStart": 1
+    }
+  ]
+}
