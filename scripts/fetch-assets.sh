@@ -14,7 +14,7 @@ music warm-862 862; music light-1167 1167
 ls -la public/sfx public/music
 # film grain overlay (generated, our own)
 mkdir -p public/fx
-[ -s public/fx/grain.png ] || python3 -c "
+[ -s public/fx/grain.png ] || { python3 -c "import numpy" 2>/dev/null || pip install --quiet numpy; } && python3 -c "
 import numpy as np, zlib, struct
 h,w=2432,1592
 n=np.random.default_rng(7).normal(128,60,(h,w)).clip(0,255).astype('uint8')
