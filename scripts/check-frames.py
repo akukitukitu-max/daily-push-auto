@@ -17,7 +17,7 @@ for path in sys.argv[1:]:
     vol = subprocess.run(['ffmpeg', '-hide_banner', '-i', path, '-af', 'volumedetect', '-f', 'null', '-'],
                          capture_output=True, text=True).stderr
     mean = float(re.search(r'mean_volume: (-?[\d.]+)', vol).group(1))
-    ok = not bad and -18 <= mean <= -10
+    ok = not bad and -21 <= mean <= -10  # mean dB, not LUFS: speech with pauses reads lower
     failed |= not ok
     print(f"{'OK  ' if ok else 'FAIL'} {path}: {len(frames)} frames, {len(bad)} corrupted, audio {mean} dB")
 sys.exit(1 if failed else 0)
