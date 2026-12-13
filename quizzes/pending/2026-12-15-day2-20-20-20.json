@@ -1,0 +1,69 @@
+{
+  "id": "2026-12-15-day2-20-20-20",
+  "template": "story",
+  "engine": "free",
+  "series": "YOU'RE IGNORING THIS",
+  "day": 2,
+  "voice": "bm_george",
+  "speed": 1.0,
+  "hookTitle": "Your eyes need THIS",
+  "hookHi": "THIS",
+  "cta": "COMMENT \"DONE\"",
+  "grain": true,
+  "music": "music/light-1167.mp3",
+  "musicStart": 2,
+  "musicVolume": 0.16,
+  "title": "Do this every 20 minutes if you use a screen 👀 #shorts",
+  "description": "Staring at screens cuts your blink rate by a third to a half, which dries out your eyes. Eye doctors recommend the 20-20-20 rule: every 20 minutes, look at something 20 feet away for 20 seconds.\n\nSource: American Academy of Ophthalmology (aao.org).\n\nDay 2 of The Daily Push: one small habit a day.\n\nFootage: Pexels. Music: Mixkit.\n\n#dailyhabits #eyes #screentime #healthtips #shorts",
+  "tags": [
+    "20 20 20 rule",
+    "eye strain",
+    "screen time",
+    "daily habits",
+    "health tips",
+    "shorts"
+  ],
+  "aiDisclosure": false,
+  "scenes": [
+    {
+      "narration": "Right now, you're probably blinking half as much as you should.",
+      "clipUrl": "https://videos.pexels.com/video-files/7351362/7351362-uhd_1440_2732_25fps.mp4",
+      "clipStart": 1
+    },
+    {
+      "narration": "When we stare at screens, we blink less.",
+      "clipUrl": "https://videos.pexels.com/video-files/5528012/5528012-uhd_1440_2560_25fps.mp4",
+      "clipStart": 0.5
+    },
+    {
+      "narration": "Our eyes dry out, get tired, and our head starts to ache.",
+      "clipUrl": "https://videos.pexels.com/video-files/6032160/6032160-uhd_1440_2732_25fps.mp4",
+      "clipStart": 1
+    },
+    {
+      "narration": "Eye doctors have a simple fix. The twenty, twenty, twenty rule.",
+      "clipUrl": "https://videos.pexels.com/video-files/12894331/12894331-uhd_1440_2560_24fps.mp4",
+      "clipStart": 1
+    },
+    {
+      "narration": "Every twenty minutes, look at something twenty feet away, for twenty seconds.",
+      "clipUrl": "https://videos.pexels.com/video-files/6342294/6342294-uhd_1440_2560_24fps.mp4",
+      "clipStart": 1
+    },
+    {
+      "narration": "Out of a window. Across the room. Anywhere far.",
+      "clipUrl": "https://videos.pexels.com/video-files/37395871/15838659_1440_2560_60fps.mp4",
+      "clipStart": 1
+    },
+    {
+      "narration": "Set a reminder on your phone, and start today.",
+      "clipUrl": "https://videos.pexels.com/video-files/6941383/6941383-uhd_1440_2732_25fps.mp4",
+      "clipStart": 1
+    },
+    {
+      "narration": "Comment done if your eyes needed this.",
+      "clipUrl": "https://videos.pexels.com/video-files/5199733/5199733-uhd_1440_2560_25fps.mp4",
+      "clipStart": 1
+    }
+  ]
+}

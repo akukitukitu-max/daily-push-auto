@@ -31,6 +31,11 @@ export type StoryProps = {
   music: string;
   musicStart: number;
   musicVolume?: number;
+  day?: number; // shows a DAY n badge
+  hookTitle?: string; // big headline over the first scene
+  hookHi?: string; // word(s) in the headline to highlight
+  cta?: string; // pill on the last scene, e.g. "COMMENT DONE"
+  grain?: boolean;
 };
 
 export const ST_FPS = 30;
@@ -142,6 +147,79 @@ const LightLeak: React.FC<{ frames: number }> = ({ frames }) => {
   );
 };
 
+const Hook: React.FC<{ title: string; hi?: string }> = ({ title, hi }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const words = title.split(/\s+/);
+  const his = new Set((hi ?? '').toUpperCase().split(/\s+/).filter(Boolean));
+  const out = interpolate(f, [fps * 2.6, fps * 3.0], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+  return (
+    <div style={{ position: 'absolute', top: 250, left: 60, right: 60, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 24px', opacity: out }}>
+      {words.map((w, i) => {
+        const sp = spring({ frame: f + 4 - i * 3, fps, config: { damping: 11, stiffness: 220 } });
+        const isHi = his.has(w.toUpperCase().replace(/[^A-Z0-9']/g, ''));
+        return (
+          <span
+            key={i}
+            style={{
+              fontFamily: sans,
+              fontWeight: 900,
+              fontSize: 108,
+              lineHeight: 1.02,
+              textTransform: 'uppercase',
+              color: isHi ? '#111' : '#fff',
+              background: isHi ? Y : 'transparent',
+              padding: isHi ? '0 14px' : 0,
+              transform: `translateY(${(1 - sp) * 60}px) rotate(${isHi ? -2 : 0}deg)`,
+              opacity: sp,
+              textShadow: isHi ? 'none' : '0 6px 0 rgba(0,0,0,0.6), 0 10px 30px rgba(0,0,0,0.6)',
+            }}
+          >
+            {w}
+          </span>
+        );
+      })}
+    </div>
+  );
+};
+
+const Cta: React.FC<{ text: string }> = ({ text }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const sp = spring({ frame: f - 6, fps, config: { damping: 10, stiffness: 200 } });
+  const pulse = 1 + 0.04 * Math.sin((f / fps) * Math.PI * 3);
+  return (
+    <div style={{ position: 'absolute', top: 820, width: '100%', display: 'flex', justifyContent: 'center' }}>
+      <div
+        style={{
+          fontFamily: sans,
+          fontWeight: 900,
+          fontSize: 64,
+          color: '#111',
+          background: Y,
+          padding: '22px 48px',
+          borderRadius: 999,
+          transform: `scale(${sp * pulse})`,
+          boxShadow: '0 16px 50px rgba(0,0,0,0.5)',
+        }}
+      >
+        {text}
+      </div>
+    </div>
+  );
+};
+
+const Grain: React.FC = () => {
+  const f = useCurrentFrame();
+  const x = ((f * 73) % 256) - 128;
+  const y = ((f * 151) % 256) - 128;
+  return (
+    <AbsoluteFill style={{ pointerEvents: 'none', opacity: 0.05, overflow: 'hidden' }}>
+      <Img src={staticFile('fx/grain.png')} style={{ position: 'absolute', left: x - 128, top: y - 128, width: 1080 + 512, height: 1920 + 512, objectFit: 'none' }} />
+    </AbsoluteFill>
+  );
+};
+
 export const Story: React.FC<StoryProps> = (p) => {
   const total = storyDuration(p);
   let at = 0;
@@ -166,8 +244,24 @@ export const Story: React.FC<StoryProps> = (p) => {
           </Sequence>
         );
       })}
+      {p.grain ? <Grain /> : null}
+      {p.hookTitle ? (
+        <Sequence from={0} durationInFrames={Math.round(3 * ST_FPS)}>
+          <Hook title={p.hookTitle} hi={p.hookHi} />
+        </Sequence>
+      ) : null}
+      {p.cta ? (
+        <Sequence from={starts[starts.length - 1]} durationInFrames={sceneFrames(p.scenes[p.scenes.length - 1]) + 15}>
+          <Cta text={p.cta} />
+        </Sequence>
+      ) : null}
       {/* series tag */}
       <div style={{ position: 'absolute', top: 120, width: '100%', textAlign: 'center' }}>
+        {p.day ? (
+          <span style={{ fontFamily: sans, fontWeight: 900, fontSize: 30, letterSpacing: 4, color: '#111', background: Y, padding: '10px 18px', marginRight: 10 }}>
+            DAY {p.day}
+          </span>
+        ) : null}
         <span
           style={{
             fontFamily: sans,
@@ -177,7 +271,7 @@ export const Story: React.FC<StoryProps> = (p) => {
             color: '#fff',
             padding: '10px 22px',
             background: 'rgba(0,0,0,0.45)',
-            borderLeft: `6px solid ${Y}`,
+            borderLeft: p.day ? 'none' : `6px solid ${Y}`,
           }}
         >
           {p.series}
