@@ -21,6 +21,7 @@ export type StoryScene = {
   clip?: string; // resolved: video file in public/ (free route)
   clipStart?: number; // seconds into the clip
   words?: { w: string; start: number; end: number }[]; // real word timings
+  callout?: string; // big key-fact text for this shot, e.g. "20 FEET AWAY"
   audio?: string; // resolved: file in public/
   duration?: number; // resolved: seconds of narration audio
 };
@@ -39,7 +40,7 @@ export type StoryProps = {
 };
 
 export const ST_FPS = 30;
-const PAD = 0.35; // seconds of air after each line
+const PAD = 0.1; // seconds of air after each line
 export const sceneFrames = (s: StoryScene) => Math.round(((s.duration ?? 3) + PAD) * ST_FPS);
 export const storyDuration = (p: StoryProps) => p.scenes.reduce((a, s) => a + sceneFrames(s), 0) + 15;
 
@@ -209,6 +210,34 @@ const Cta: React.FC<{ text: string }> = ({ text }) => {
   );
 };
 
+const Callout: React.FC<{ text: string }> = ({ text }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const sp = spring({ frame: f - 3, fps, config: { damping: 12, stiffness: 240 } });
+  return (
+    <div style={{ position: 'absolute', top: 700, width: '100%', display: 'flex', justifyContent: 'center' }}>
+      <div
+        style={{
+          fontFamily: sans,
+          fontWeight: 900,
+          fontSize: 96,
+          lineHeight: 1,
+          color: '#111',
+          background: Y,
+          padding: '16px 34px',
+          transform: `scale(${0.6 + 0.4 * sp}) rotate(-2deg)`,
+          opacity: sp,
+          boxShadow: '0 14px 40px rgba(0,0,0,0.45)',
+          textAlign: 'center',
+          maxWidth: 900,
+        }}
+      >
+        {text}
+      </div>
+    </div>
+  );
+};
+
 const Grain: React.FC = () => {
   const f = useCurrentFrame();
   const x = ((f * 73) % 256) - 128;
@@ -237,6 +266,7 @@ export const Story: React.FC<StoryProps> = (p) => {
             {s.clip ? <Footage src={s.clip} start={s.clipStart ?? 0} frames={frames} i={i} /> : <KenBurns src={s.image!} frames={frames} i={i} />}
             <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 25%, rgba(0,0,0,0) 50%, rgba(0,0,0,0.65) 100%)' }} />
             <AbsoluteFill style={{ boxShadow: 'inset 0 0 220px 60px rgba(0,0,0,0.7)' }} />
+            {s.callout ? <Callout text={s.callout} /> : null}
             <Captions text={s.narration} seconds={s.duration ?? 3} timed={s.words} />
             {i > 0 ? <LightLeak frames={10} /> : null}
             <Audio src={staticFile(s.audio!)} volume={1} />
