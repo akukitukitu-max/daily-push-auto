@@ -38,11 +38,13 @@ def main():
     if not stories:
         print('No free-route stories pending.')
         return
-    pipe = KPipeline(lang_code='a')
+    pipes = {}
     for f, s in stories:
         out = ROOT / 'public' / 'gen' / s['id']
         out.mkdir(parents=True, exist_ok=True)
         voice, speed = s.get('voice', 'am_michael'), s.get('speed', 0.95)
+        lang = 'b' if voice.startswith('b') else 'a'  # British voices need the British pipeline
+        pipe = pipes.setdefault(lang, KPipeline(lang_code=lang))
         print(f"Story {s['id']}: {len(s['scenes'])} scenes, voice {voice}", flush=True)
         clips = {}
         for i, sc in enumerate(s['scenes']):
