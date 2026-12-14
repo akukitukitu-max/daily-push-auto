@@ -27,12 +27,23 @@ YouTube does not monetise "inauthentic content": mass-produced or repetitive vid
 - Only licensed material: Pexels footage, Mixkit music and sound effects. No clips, music or images from other channels.
 - When unsure, or when Akshay's choice is needed (new format, new series, anything risky), ask him before publishing.
 
+## Workflow for every video (Akshay)
+1. Research a topic that can go viral (YouTube search, trend data from Akshay's Google Sheet, Shorts outliers).
+2. Write the script with a proper flow: hook, the surprise or the fact, why it works, what to do today, call to action.
+3. Make the video (shot plan first, see below).
+4. Send it to Akshay for approval. Nothing goes further without his approval of that exact video.
+5. Ask him whether to keep it ready to post; only after his yes, prepare it for upload.
+6. Post at the planned time from the post planner (2 a day, times always different).
+- Track every video in the post planner Sheet: https://claude.ai/artifact/MkCphjvj7sLYi4am4KabGD
+- Anything Akshay must do goes to him as a tick-box list; remind him of anything not ticked (Done / Reschedule / Drop it).
+
 ## Plan first
 - Every video gets a shot plan in plans/<id>.md before footage is searched: each line, the on-screen callout, the shot needed, the search words, the chosen clip, and the sources.
 - Footage must match what the voice is saying at that moment.
 
 ## Video
-- 9:16, 22-30 seconds, hook headline in the first 2 seconds, captions timed to the voice
+- 9:16, 22-30 seconds, hook headline in the first 2 seconds
+- Badge shows HABIT #N (2 videos a day, so not DAY N), captions timed to the voice
 - Key fact as a hand-drawn highlight callout
 - A 2-second ending with "Comment DONE" (or a varied call to action) while the music fades out; never cut the ending short
 - Check the first frame, a few middle frames and the last 3 seconds before sending
