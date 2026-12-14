@@ -42,6 +42,10 @@ export type StoryProps = {
   hookHi?: string; // word(s) in the headline to highlight
   cta?: string; // pill on the last scene, e.g. "COMMENT DONE"
   grain?: boolean;
+  accent?: string; // highlight colour (default yellow)
+  tint?: string; // colour wash over footage, e.g. warm evening orange
+  badge?: string; // badge word before the number (default DAY)
+  transitionShift?: number; // rotates the transition order
 };
 
 export const ST_FPS = 30;
@@ -51,7 +55,8 @@ const T = 8; // frames per transition
 export const sceneFrames = (s: StoryScene) => Math.round(((s.duration ?? 3) + PAD) * ST_FPS);
 export const storyDuration = (p: StoryProps) => p.scenes.reduce((a, s) => a + sceneFrames(s), 0) + END_HOLD;
 
-const Y = '#FFD400';
+let Y = '#FFD400';
+let SHIFT = 0;
 const sans = "'Inter', sans-serif";
 
 /* word timing spread across the line by length */
@@ -262,7 +267,7 @@ const Grain: React.FC = () => {
 };
 
 const presentation = (k: number) => {
-  switch (k % 4) {
+  switch ((k + SHIFT) % 4) {
     case 0:
       return slide({ direction: 'from-bottom' });
     case 1:
@@ -275,6 +280,8 @@ const presentation = (k: number) => {
 };
 
 export const Story: React.FC<StoryProps> = (p) => {
+  Y = p.accent ?? '#FFD400';
+  SHIFT = p.transitionShift ?? 0;
   const total = storyDuration(p);
   const n = p.scenes.length;
   let at = 0;
@@ -300,6 +307,7 @@ export const Story: React.FC<StoryProps> = (p) => {
             : [seq];
         })}
       </TransitionSeries>
+      {p.tint ? <AbsoluteFill style={{ background: p.tint, mixBlendMode: 'soft-light' }} /> : null}
       <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 25%, rgba(0,0,0,0) 50%, rgba(0,0,0,0.65) 100%)' }} />
       <AbsoluteFill style={{ boxShadow: 'inset 0 0 220px 60px rgba(0,0,0,0.7)' }} />
       {p.scenes.map((s, i) => {
@@ -330,7 +338,7 @@ export const Story: React.FC<StoryProps> = (p) => {
       <div style={{ position: 'absolute', top: 120, width: '100%', textAlign: 'center' }}>
         {p.day ? (
           <span style={{ fontFamily: sans, fontWeight: 900, fontSize: 30, letterSpacing: 4, color: '#111', background: Y, padding: '10px 18px', marginRight: 10 }}>
-            DAY {p.day}
+            {p.badge ?? 'DAY'} {p.badge ? `#${p.day}` : p.day}
           </span>
         ) : null}
         <span
