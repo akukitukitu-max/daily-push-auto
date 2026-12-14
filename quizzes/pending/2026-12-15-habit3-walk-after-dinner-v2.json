@@ -1,0 +1,98 @@
+{
+  "id": "2026-12-15-habit3-walk-after-dinner-v2",
+  "template": "story",
+  "engine": "free",
+  "series": "YOU'RE IGNORING THIS",
+  "day": 3,
+  "badge": "HABIT",
+  "voice": "bm_george",
+  "speed": 1.05,
+  "hookTitle": "Don't SIT after dinner",
+  "hookHi": "SIT",
+  "cta": "TRY IT TONIGHT",
+  "grain": true,
+  "accent": "#FF8A3D",
+  "tint": "linear-gradient(180deg, rgba(255,140,60,0.55), rgba(120,40,140,0.35))",
+  "transitionShift": 2,
+  "music": "music/warm-862.mp3",
+  "musicStart": 3,
+  "musicVolume": 0.15,
+  "aiDisclosure": false,
+  "title": "Don't sit down after dinner 🚶 #shorts",
+  "description": "After a meal your blood sugar rises for about an hour. Using your muscles helps clear it: research shows even a few minutes of light walking after eating lowers the spike. Lying down right after a big meal can also bring on heartburn.\n\nTonight's habit: a slow 10-minute walk after dinner. Around the house is enough.\n\nSources: Buffey et al., Sports Medicine (2022); NHS: Heartburn and acid reflux.\nGeneral information, not medical advice.\n\nHabit #3 of The Daily Push: one small habit a day.\n\nFootage: Pexels. Music: Mixkit.\n\n#dailyhabits #walking #healthyhabits #healthtips #shorts",
+  "tags": [
+    "walk after dinner",
+    "walk after eating",
+    "blood sugar",
+    "daily habits",
+    "health tips",
+    "shorts"
+  ],
+  "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/35119672/",
+    "https://www.nhs.uk/conditions/heartburn-and-acid-reflux/"
+  ],
+  "scenes": [
+    {
+      "narration": "Stop. Don't sit down after dinner.",
+      "shot": "Man finishing dinner at the table",
+      "search": "eating dinner",
+      "clipId": "7126075",
+      "clipUrl": "https://videos.pexels.com/video-files/7126075/7126075-uhd_1440_2560_24fps.mp4",
+      "clipStart": 1
+    },
+    {
+      "narration": "After a meal, your blood sugar climbs for the next hour.",
+      "callout": "BLOOD SUGAR ↑",
+      "shot": "Blood sugar being checked with a glucometer",
+      "search": "glucometer",
+      "clipId": "7579796",
+      "clipUrl": "https://videos.pexels.com/video-files/7579796/7579796-hd_1080_1920_25fps.mp4",
+      "clipStart": 1
+    },
+    {
+      "narration": "Your muscles can soak that sugar up, but only if you use them.",
+      "callout": "USE YOUR MUSCLES",
+      "shot": "Close-up of legs walking on a sidewalk",
+      "search": "legs walking",
+      "clipId": "9928863",
+      "clipUrl": "https://videos.pexels.com/video-files/9928863/9928863-hd_1080_1920_30fps.mp4",
+      "clipStart": 0.5
+    },
+    {
+      "narration": "Studies found that even a few minutes of light walking after eating lowers that sugar spike.",
+      "callout": "A FEW MINUTES",
+      "shot": "Person walking down a street at night",
+      "search": "walking at night",
+      "clipId": "16538871",
+      "clipUrl": "https://videos.pexels.com/video-files/16538871/16538871-uhd_1440_2560_24fps.mp4",
+      "clipStart": 1
+    },
+    {
+      "narration": "And lying down straight after a big meal can push stomach acid up, and cause heartburn.",
+      "callout": "HEARTBURN",
+      "shot": "Person lying down on a sofa",
+      "search": "lying on couch",
+      "clipId": "6787448",
+      "clipUrl": "https://videos.pexels.com/video-files/6787448/6787448-uhd_1440_2560_30fps.mp4",
+      "clipStart": 1
+    },
+    {
+      "narration": "So here's tonight's habit. A slow, ten minute walk after dinner. Around the house is enough.",
+      "callout": "10-MIN WALK",
+      "shot": "Couple walking and talking in the evening",
+      "search": "walking at night",
+      "clipId": "5909008",
+      "clipUrl": "https://videos.pexels.com/video-files/5909008/5909008-uhd_1440_2560_24fps.mp4",
+      "clipStart": 1
+    },
+    {
+      "narration": "Habit number three. Try it tonight, and follow for one small habit a day.",
+      "shot": "Family strolling a city street at night",
+      "search": "walking at night",
+      "clipId": "27844618",
+      "clipUrl": "https://videos.pexels.com/video-files/27844618/12240587_1440_2560_30fps.mp4",
+      "clipStart": 1
+    }
+  ]
+}
