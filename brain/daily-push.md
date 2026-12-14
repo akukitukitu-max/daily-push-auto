@@ -1,54 +1,52 @@
-# Brain: The Daily Push (quiz Shorts)
+# Brain: The Daily Push (daily habit Shorts)
 
-Every task reads this file first. Format rules change only with Akshay's approval.
-The "What works" section is updated by the Sunday review.
+Every task reads this file first. Rules marked (Akshay) change only with his approval.
 
 ## Identity
-- Channel: The Daily Push
-- Audience: Indian students and young adults, 16-30
-- Language: simple English on screen; Hinglish allowed in titles
-- Promise: "Test your brain in 30 seconds"
+- Channel: The Daily Push (@thedailypush-g5v)
+- Promise: one small habit a day to push yourself to be better
+- Audience: Indian students and young adults, 16-35
+- Voice: British male (Kokoro bm_george, speed about 1.05), English
+- Two series that alternate:
+  - "Nobody told you this": surprising, little-known habits backed by science
+  - "You're ignoring this": basics everyone knows but doesn't do
 
-## Format (never change without approval)
-- 9:16, about 26 seconds, 3 questions per Short
-- Hook on screen for 2 seconds, e.g. "Only 3% get all 3 right"
-- Each question: 4 options, 5-second countdown, then the answer and a one-line fact
-- Last card: "Comment your score out of 3"
-- No emoji in on-screen text (they don't render reliably); emoji are fine in titles
-- Question text max 80 characters, each option max 28 characters, fact max 110 characters
+## Never repeat a template (Akshay)
+YouTube does not monetise "inauthentic content": mass-produced or repetitive videos that look made from a template with little variation. So every video must look and feel different from the last few:
+- Rotate the transition set (slide, wipe, fade, flip, clock-wipe), the highlight colour, the caption position and style, the hook-text layout, the music track and the shot types.
+- Never use the same music track in two videos in a row; keep a rotation of at least 6 tracks.
+- Vary the video structure too: e.g. myth vs fact, step-by-step, "3 signs you need this", before/after, a question hook.
+- Each video must give real value: a clear, sourced fact and one thing to do today.
+- Before rendering, compare the plan with the last 5 videos (plans/) and change anything that repeats.
 
-## Quiz file (quizzes/pending/<id>.json)
-- id: date + number, e.g. 2026-12-10-1
-- Fields: id, topic, hook, endLine, title, description, tags, questions[]
-- Each question: q, options (4), answer (0-3), fact, source (a link that confirms the answer)
-- Put the right answer in a different position across the 3 questions
+## YouTube guidelines (Akshay)
+- Check every video against YouTube's Community Guidelines, monetisation (YPP) policies, and the medical misinformation policy.
+- Health claims must match a health authority (NHS, WHO, AAO, ADA, Mayo Clinic, ICMR and similar). No claim without a source link in the plan and the description.
+- If something goes against the guidelines, use a compliant alternative; if there is none, drop it.
+- Altered or synthetic content that looks real must be disclosed; stock footage plus a narrator does not need it.
+- Only licensed material: Pexels footage, Mixkit music and sound effects. No clips, music or images from other channels.
+- When unsure, or when Akshay's choice is needed (new format, new series, anything risky), ask him before publishing.
 
-## Topics allowed
-- India GK, science, history, geography, space, cricket and sport, brands and logos, inventions, logic puzzles, English words
+## Plan first
+- Every video gets a shot plan in plans/<id>.md before footage is searched: each line, the on-screen callout, the shot needed, the search words, the chosen clip, and the sources.
+- Footage must match what the voice is saying at that moment.
+
+## Video
+- 9:16, 22-30 seconds, hook headline in the first 2 seconds, captions timed to the voice
+- Key fact as a hand-drawn highlight callout
+- A 2-second ending with "Comment DONE" (or a varied call to action) while the music fades out; never cut the ending short
+- Check the first frame, a few middle frames and the last 3 seconds before sending
+
+## Posting (Akshay)
+- Never post at the same time as the previous day's video. Vary the hour and the minute every day, between 12 PM and 9 PM IST.
+- Upload as public directly when Akshay has approved (switching private to public afterwards costs vidIQ credits).
+- vidIQ free plan: 3 YouTube uploads a day.
+- After 2-3 weeks, favour the hours that perform best, but still never repeat the exact time.
 
 ## Never
-- Politics, elections, religion debates, caste, tragedies, crime, real people's private lives
-- Questions whose answer is disputed or changes often (current office-holders, prices, records that may be broken)
-- Copied questions, images or clips from other channels
-- Trick questions with two defensible answers
+- Politics, religion debates, caste, tragedies, crime, real people's private lives
+- Unsafe advice (e.g. cotton buds inside the ear); risky health claims; anything that contradicts doctors
+- Copied content from other channels
 
-## Fact-check rule
-- Every answer needs a source link from an official site, an encyclopedia or a major news outlet
-- If any answer is unsure, drop that question
-
-## Titles and descriptions
-- Title under 60 characters, a challenge, one emoji max
-  - e.g. "90% Indians fail Q3 😳 | India GK Quiz"
-- Description: one challenge line, "New quiz every day", affiliate line (when set up), 3-5 hashtags incl. #shorts
-- Pinned comment: "Score? Comment below" + affiliate link (when set up)
-
-## Scoring an idea (1-10)
-- Hook strength, topic fit for the audience, answer certainty, novelty vs. last 30 quizzes, matches "What works"
-- 8 or more with a clean fact-check is approved automatically
-
-## Posting
-- 2 Shorts a day, 1 pm and 7 pm IST
-- Every Sunday: one long video compiled from the week's 14 quizzes
-
-## What works (updated weekly by the review)
+## What works (updated by the weekly review)
 - (empty at start)
