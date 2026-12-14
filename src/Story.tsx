@@ -11,6 +11,11 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from 'remotion';
+import { TransitionSeries, linearTiming } from '@remotion/transitions';
+import { slide } from '@remotion/transitions/slide';
+import { wipe } from '@remotion/transitions/wipe';
+import { fade } from '@remotion/transitions/fade';
+import { Highlight } from '@remotion/rough-notation';
 import '@fontsource/inter/800.css';
 import '@fontsource/inter/900.css';
 
@@ -40,9 +45,11 @@ export type StoryProps = {
 };
 
 export const ST_FPS = 30;
-const PAD = 0.1; // seconds of air after each line
+const PAD = 0.22; // seconds of air after each line
+const END_HOLD = 60; // frames: 2 s ending hold for the CTA
+const T = 8; // frames per transition
 export const sceneFrames = (s: StoryScene) => Math.round(((s.duration ?? 3) + PAD) * ST_FPS);
-export const storyDuration = (p: StoryProps) => p.scenes.reduce((a, s) => a + sceneFrames(s), 0) + 15;
+export const storyDuration = (p: StoryProps) => p.scenes.reduce((a, s) => a + sceneFrames(s), 0) + END_HOLD;
 
 const Y = '#FFD400';
 const sans = "'Inter', sans-serif";
@@ -190,7 +197,7 @@ const Cta: React.FC<{ text: string }> = ({ text }) => {
   const sp = spring({ frame: f - 6, fps, config: { damping: 10, stiffness: 200 } });
   const pulse = 1 + 0.04 * Math.sin((f / fps) * Math.PI * 3);
   return (
-    <div style={{ position: 'absolute', top: 820, width: '100%', display: 'flex', justifyContent: 'center' }}>
+    <div style={{ position: 'absolute', top: 960, width: '100%', display: 'flex', justifyContent: 'center' }}>
       <div
         style={{
           fontFamily: sans,
@@ -213,26 +220,31 @@ const Cta: React.FC<{ text: string }> = ({ text }) => {
 const Callout: React.FC<{ text: string }> = ({ text }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const sp = spring({ frame: f - 3, fps, config: { damping: 12, stiffness: 240 } });
+  const sp = spring({ frame: f - 2, fps, config: { damping: 13, stiffness: 230 } });
   return (
-    <div style={{ position: 'absolute', top: 700, width: '100%', display: 'flex', justifyContent: 'center' }}>
+    <div style={{ position: 'absolute', top: 690, width: '100%', display: 'flex', justifyContent: 'center' }}>
       <div
         style={{
           fontFamily: sans,
           fontWeight: 900,
-          fontSize: 96,
-          lineHeight: 1,
+          fontSize: 100,
+          lineHeight: 1.05,
           color: '#111',
-          background: Y,
-          padding: '16px 34px',
-          transform: `scale(${0.6 + 0.4 * sp}) rotate(-2deg)`,
-          opacity: sp,
-          boxShadow: '0 14px 40px rgba(0,0,0,0.45)',
           textAlign: 'center',
-          maxWidth: 900,
+          maxWidth: 940,
+          opacity: sp,
+          scale: String(0.7 + 0.3 * sp),
+          rotate: '-2deg',
         }}
       >
-        {text}
+        <Highlight
+          color={Y}
+          iterations={2}
+          padding={18}
+          progress={interpolate(f, [2, 12], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })}
+        >
+          {text}
+        </Highlight>
       </div>
     </div>
   );
@@ -249,28 +261,56 @@ const Grain: React.FC = () => {
   );
 };
 
+const presentation = (k: number) => {
+  switch (k % 4) {
+    case 0:
+      return slide({ direction: 'from-bottom' });
+    case 1:
+      return wipe({ direction: 'from-left' });
+    case 2:
+      return fade();
+    default:
+      return slide({ direction: 'from-right' });
+  }
+};
+
 export const Story: React.FC<StoryProps> = (p) => {
   const total = storyDuration(p);
+  const n = p.scenes.length;
   let at = 0;
   const starts = p.scenes.map((s) => {
     const st = at;
     at += sceneFrames(s);
     return st;
   });
+  // visual length of each shot: its line + the overlap of the transition into the next shot
+  const visLen = (i: number) => sceneFrames(p.scenes[i]) + (i < n - 1 ? T : END_HOLD);
   return (
     <AbsoluteFill style={{ background: '#000' }}>
+      <TransitionSeries>
+        {p.scenes.flatMap((s, i) => {
+          const frames = visLen(i);
+          const seq = (
+            <TransitionSeries.Sequence key={`s${i}`} durationInFrames={frames}>
+              {s.clip ? <Footage src={s.clip} start={s.clipStart ?? 0} frames={frames} i={i} /> : <KenBurns src={s.image!} frames={frames} i={i} />}
+            </TransitionSeries.Sequence>
+          );
+          return i < n - 1
+            ? [seq, <TransitionSeries.Transition key={`t${i}`} presentation={presentation(i)} timing={linearTiming({ durationInFrames: T })} />]
+            : [seq];
+        })}
+      </TransitionSeries>
+      <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 25%, rgba(0,0,0,0) 50%, rgba(0,0,0,0.65) 100%)' }} />
+      <AbsoluteFill style={{ boxShadow: 'inset 0 0 220px 60px rgba(0,0,0,0.7)' }} />
       {p.scenes.map((s, i) => {
-        const frames = sceneFrames(s) + (i === p.scenes.length - 1 ? 15 : 0);
+        const frames = sceneFrames(s) + (i === n - 1 ? END_HOLD : 0);
         return (
           <Sequence key={i} from={starts[i]} durationInFrames={frames}>
-            {s.clip ? <Footage src={s.clip} start={s.clipStart ?? 0} frames={frames} i={i} /> : <KenBurns src={s.image!} frames={frames} i={i} />}
-            <AbsoluteFill style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0.55) 0%, rgba(0,0,0,0) 25%, rgba(0,0,0,0) 50%, rgba(0,0,0,0.65) 100%)' }} />
-            <AbsoluteFill style={{ boxShadow: 'inset 0 0 220px 60px rgba(0,0,0,0.7)' }} />
             {s.callout ? <Callout text={s.callout} /> : null}
-            <Captions text={s.narration} seconds={s.duration ?? 3} timed={s.words} />
-            {i > 0 ? <LightLeak frames={10} /> : null}
+            {i < n - 1 || !p.cta ? <Captions text={s.narration} seconds={s.duration ?? 3} timed={s.words} /> : null}
+            {i > 0 && i % 3 === 0 ? <LightLeak frames={12} /> : null}
             <Audio src={staticFile(s.audio!)} volume={1} />
-            {i > 0 ? <Audio src={staticFile('sfx/whoosh.mp3')} startFrom={4} volume={0.45} /> : null}
+            {i > 0 ? <Audio src={staticFile('sfx/whoosh.mp3')} startFrom={6} volume={0.3} /> : null}
           </Sequence>
         );
       })}
@@ -281,8 +321,9 @@ export const Story: React.FC<StoryProps> = (p) => {
         </Sequence>
       ) : null}
       {p.cta ? (
-        <Sequence from={starts[starts.length - 1]} durationInFrames={sceneFrames(p.scenes[p.scenes.length - 1]) + 15}>
+        <Sequence from={starts[starts.length - 1]} durationInFrames={sceneFrames(p.scenes[p.scenes.length - 1]) + END_HOLD}>
           <Cta text={p.cta} />
+          <Captions text={p.scenes[p.scenes.length - 1].narration} seconds={p.scenes[p.scenes.length - 1].duration ?? 3} timed={p.scenes[p.scenes.length - 1].words} />
         </Sequence>
       ) : null}
       {/* series tag */}
@@ -311,7 +352,7 @@ export const Story: React.FC<StoryProps> = (p) => {
       <Audio
         src={staticFile(p.music)}
         startFrom={Math.round(p.musicStart * ST_FPS)}
-        volume={(fr) => interpolate(fr, [0, 10, total - 20, total], [0, p.musicVolume ?? 0.28, p.musicVolume ?? 0.28, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })}
+        volume={(fr) => interpolate(fr, [0, 10, total - 50, total - 50 + 20, total], [0, p.musicVolume ?? 0.28, p.musicVolume ?? 0.28, (p.musicVolume ?? 0.28) * 1.6, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' })}
       />
     </AbsoluteFill>
   );
