@@ -1,0 +1,56 @@
+{
+  "id": "trailer-66-days",
+  "template": "story",
+  "engine": "free",
+  "series": "A DAILY PUSH FILM",
+  "voice": "bm_george",
+  "speed": 0.92,
+  "grain": true,
+  "music": "music/cinematic-680.mp3",
+  "musicStart": 0,
+  "musicVolume": 0.2,
+  "aiDisclosure": false,
+  "title": "66 Days trailer (internal)",
+  "scenes": [
+    {
+      "narration": "Everyone told him it takes twenty one days to build a habit.",
+      "clipUrl": "https://videos.pexels.com/video-files/34977302/14817203_1920_1080_60fps.mp4",
+      "clipStart": 1
+    },
+    {
+      "narration": "Nobody told him that was a lie.",
+      "clipUrl": "https://videos.pexels.com/video-files/9968429/9968429-hd_1920_1080_30fps.mp4",
+      "clipStart": 1
+    },
+    {
+      "narration": "Same alarm. Same snooze. Same promise.",
+      "clipUrl": "https://videos.pexels.com/video-files/7555164/7555164-hd_1920_1080_24fps.mp4",
+      "clipStart": 1
+    },
+    {
+      "narration": "Day nine, he missed once. Then twice.",
+      "clipUrl": "https://videos.pexels.com/video-files/9968431/9968431-hd_1920_1080_30fps.mp4",
+      "clipStart": 1
+    },
+    {
+      "narration": "Then researchers actually measured it.",
+      "clipUrl": "https://videos.pexels.com/video-files/6470925/6470925-hd_1920_1080_25fps.mp4",
+      "clipStart": 1
+    },
+    {
+      "narration": "Sixty six days.",
+      "clipUrl": "https://videos.pexels.com/video-files/3638386/3638386-hd_1920_1080_24fps.mp4",
+      "clipStart": 1
+    },
+    {
+      "narration": "Day twenty three, he missed. Day twenty four, he came back.",
+      "clipUrl": "https://videos.pexels.com/video-files/6326766/6326766-hd_1920_1080_25fps.mp4",
+      "clipStart": 1
+    },
+    {
+      "narration": "Motivation didn't change his life. Coming back did.",
+      "clipUrl": "https://videos.pexels.com/video-files/40145656/17147024_1920_1080_25fps.mp4",
+      "clipStart": 1
+    }
+  ]
+}
