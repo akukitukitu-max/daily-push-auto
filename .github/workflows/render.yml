@@ -48,7 +48,7 @@ jobs:
 
       - name: Gemini route stories (AI images + Gemini voice)
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINIAPIKEY }}
         run: |
           if grep -l '"template": "story"' quizzes/pending/*.json 2>/dev/null | xargs -r grep -L '"engine": "free"' | grep -q .; then
             pip install --quiet google-genai && python3 scripts/gen_story_assets.py
