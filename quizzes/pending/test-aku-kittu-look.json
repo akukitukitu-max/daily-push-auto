@@ -1,0 +1,26 @@
+{
+  "id": "test-aku-kittu-look",
+  "template": "story",
+  "series": "A DAILY PUSH FILM",
+  "voice": "Charon",
+  "voiceStyle": "calm, deep, cinematic narrator, slow and warm",
+  "music": "music/cinematic-680.mp3",
+  "musicStart": 0,
+  "musicVolume": 0.18,
+  "aiDisclosure": true,
+  "title": "Character test (internal)",
+  "scenes": [
+    {
+      "narration": "Aku was twenty-four. Same alarm. Same snooze.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim build, short black hair, light stubble, warm brown skin, grey hoodie over a plain t-shirt, lying awake in bed at night in a small Bengaluru apartment, phone glow on his face, rain on the window, cinematic animated film still, semi-realistic 3D animation style, moody teal and warm amber lighting, soft film grain, Bengaluru India setting"
+    },
+    {
+      "narration": "Kittu left his running shoes by the door.",
+      "imagePrompt": "Kittu, his wife, a 24-year-old Indian woman, long black hair in a loose braid, kind eyes, wearing a simple mustard kurta, quietly placing a pair of running shoes by the apartment door at night, warm lamp light, cinematic animated film still, semi-realistic 3D animation style, moody teal and warm amber lighting, soft film grain, Bengaluru India setting"
+    },
+    {
+      "narration": "Day twenty-four. He came back.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim build, short black hair, light stubble, warm brown skin, grey hoodie over a plain t-shirt, soaked from rain, smiling as he steps into the apartment while Kittu, his wife, a 24-year-old Indian woman, long black hair in a loose braid, kind eyes, wearing a simple mustard kurta smiles at him from the kitchen, cinematic animated film still, semi-realistic 3D animation style, moody teal and warm amber lighting, soft film grain, Bengaluru India setting"
+    }
+  ]
+}
