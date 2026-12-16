@@ -1,0 +1,30 @@
+{
+  "id": "test-style-options",
+  "template": "story",
+  "series": "A DAILY PUSH FILM",
+  "voice": "Charon",
+  "voiceStyle": "calm, deep, cinematic narrator",
+  "music": "music/cinematic-680.mp3",
+  "musicStart": 0,
+  "musicVolume": 0.18,
+  "aiDisclosure": true,
+  "title": "Style test (internal)",
+  "scenes": [
+    {
+      "narration": "Style A.",
+      "imagePrompt": "Aku, a 24-year-old Indian man with short black hair and light stubble in a grey hoodie, steps into a small Bengaluru apartment soaked from rain, while his wife Kittu, a 24-year-old Indian woman with a long black braid in a mustard kurta, smiles at him from the kitchen, night, warm lamp light, semi-realistic 3D animated film still, soft cinematic lighting, teal and amber palette"
+    },
+    {
+      "narration": "Style B.",
+      "imagePrompt": "Aku, a 24-year-old Indian man with short black hair and light stubble in a grey hoodie, steps into a small Bengaluru apartment soaked from rain, while his wife Kittu, a 24-year-old Indian woman with a long black braid in a mustard kurta, smiles at him from the kitchen, night, warm lamp light, hand-painted 2D anime film style, soft watercolor backgrounds, gentle warm light, emotional and calm"
+    },
+    {
+      "narration": "Style C.",
+      "imagePrompt": "Aku, a 24-year-old Indian man with short black hair and light stubble in a grey hoodie, steps into a small Bengaluru apartment soaked from rain, while his wife Kittu, a 24-year-old Indian woman with a long black braid in a mustard kurta, smiles at him from the kitchen, night, warm lamp light, dark cinematic realistic film still, moody low-key lighting, shallow depth of field, rain reflections, 35mm film grain"
+    },
+    {
+      "narration": "Style D.",
+      "imagePrompt": "Aku, a 24-year-old Indian man with short black hair and light stubble in a grey hoodie, steps into a small Bengaluru apartment soaked from rain, while his wife Kittu, a 24-year-old Indian woman with a long black braid in a mustard kurta, smiles at him from the kitchen, night, warm lamp light, minimal flat vector illustration, limited palette of deep navy, teal and warm orange, clean shapes, soft gradients"
+    }
+  ]
+}
