@@ -31,18 +31,17 @@ def retry(fn, tries=4):
             time.sleep(wait)
 
 
-def make_image(prompt: str, out: Path):
-    full = (
-        prompt
-        + ' Vertical 9:16 cinematic frame, photorealistic, dramatic lighting, rich colour grade, '
+def make_image(prompt: str, out: Path, aspect: str = '9:16', suffix: str = ''):
+    full = prompt + (suffix or (
+        ' Vertical 9:16 cinematic frame, photorealistic, dramatic lighting, rich colour grade, '
         'shallow depth of field, no text, no letters, no watermark, no logos.'
-    )
+    ))
 
     def call():
         it = client.interactions.create(
             model=IMAGE_MODEL,
             input=full,
-            response_format={'type': 'image', 'mime_type': 'image/jpeg', 'aspect_ratio': '9:16', 'image_size': '2K'},
+            response_format={'type': 'image', 'mime_type': 'image/jpeg', 'aspect_ratio': aspect, 'image_size': '2K'},
         )
         img = it.output_image
         if not img or not img.data:
@@ -81,7 +80,7 @@ def make_voice(text: str, voice: str, style: str, out: Path) -> float:
 def main():
     files = sorted(PENDING.glob('*.json'))
     stories = [(f, json.loads(f.read_text())) for f in files]
-    stories = [(f, s) for f, s in stories if s.get('template') == 'story' and s.get('engine', 'gemini') == 'gemini']
+    stories = [(f, s) for f, s in stories if s.get('template') in ('story', 'film') and s.get('engine', 'gemini') == 'gemini']
     if not stories:
         print('No pending stories.')
         return
@@ -94,9 +93,10 @@ def main():
         for i, sc in enumerate(s['scenes']):
             img = out_dir / f's{i}.jpg'
             wav = out_dir / f's{i}.wav'
-            make_image(sc['imagePrompt'], img)
+            if sc.get('imagePrompt'):
+                make_image(sc['imagePrompt'], img, s.get('aspect', '9:16'), s.get('imageSuffix', ''))
+                sc['image'] = f"gen/{s['id']}/s{i}.jpg"
             sc['duration'] = round(make_voice(sc['narration'], voice, style, wav), 3)
-            sc['image'] = f"gen/{s['id']}/s{i}.jpg"
             sc['audio'] = f"gen/{s['id']}/s{i}.wav"
             print(f'  scene {i + 1}: {sc["duration"]:.2f}s', flush=True)
         (out_dir / 'resolved.json').write_text(json.dumps(s, ensure_ascii=False, indent=2))

@@ -24,6 +24,14 @@ const validate = (quiz, file) => {
   const fail = (m) => {
     throw new Error(`${file}: ${m}`);
   };
+  if (quiz.template === 'film') {
+    if (!quiz.id || file !== `${quiz.id}.json`) fail('file name must be <id>.json');
+    if (!Array.isArray(quiz.scenes) || quiz.scenes.length < 3 || quiz.scenes.length > 60) fail('needs 3-60 scenes');
+    quiz.scenes.forEach((s, i) => {
+      if (!s.narration || !s.audio || !s.duration) fail(`scene ${i + 1} missing narration, audio or duration`);
+    });
+    return;
+  }
   if (quiz.template === 'story') {
     if (!quiz.id || file !== `${quiz.id}.json`) fail('file name must be <id>.json');
     if (!quiz.title || quiz.title.length > 100) fail('title missing or over 100 characters');
@@ -54,13 +62,13 @@ const results = [];
 
 for (const file of files) {
   let quiz = JSON.parse(fs.readFileSync(path.join(pendingDir, file), 'utf8'));
-  if (quiz.template === 'story') {
+  if (quiz.template === 'story' || quiz.template === 'film') {
     const resolved = path.join(root, 'public', 'gen', quiz.id, 'resolved.json');
     if (!fs.existsSync(resolved)) throw new Error(`${file}: no generated assets at ${resolved}`);
     quiz = JSON.parse(fs.readFileSync(resolved, 'utf8'));
   }
   validate(quiz, file);
-  const compId = { story: 'Story', premium: 'Premium', 'guess-country': 'GuessCountry' }[quiz.template] ?? 'Quiz';
+  const compId = { film: 'Film', story: 'Story', premium: 'Premium', 'guess-country': 'GuessCountry' }[quiz.template] ?? 'Quiz';
   const composition = await selectComposition({ serveUrl, id: compId, inputProps: quiz, browserExecutable });
   const rawLocation = path.join(outDir, `${quiz.id}.raw.mp4`);
   const outputLocation = path.join(outDir, `${quiz.id}.mp4`);

@@ -1,0 +1,149 @@
+{
+  "id": "2026-12-19-film-66-days",
+  "template": "film",
+  "aspect": "16:9",
+  "imageSuffix": ", semi-realistic 3D animated film still, soft cinematic lighting, teal and amber colour palette, Bengaluru, India. Wide 16:9 cinematic frame, no text, no letters, no numbers, no watermark, no logos.",
+  "title": "66 Days. | An Animated Short Film",
+  "endTitle": "66 DAYS",
+  "endSub": "A DAILY PUSH FILM",
+  "endCta": "SUBSCRIBE FOR YOUR DAILY PUSH",
+  "voice": "Charon",
+  "voiceStyle": "calm, deep, warm cinematic narrator; slow, reflective pacing with gentle pauses; quietly emotional",
+  "music": "music/cinematic-680.mp3",
+  "musicStart": 0,
+  "musicVolume": 0.16,
+  "grain": true,
+  "aiDisclosure": true,
+  "description": "Everyone says it takes 21 days to build a habit. The research says otherwise.\n\nAku, a sales guy in Bengaluru, keeps promising himself he'll start running tomorrow. This is what changed when he stopped chasing 21 days and started coming back.\n\nThe science: In a 2010 University College London study (Lally et al., European Journal of Social Psychology), it took a median of 66 days for a daily habit to feel automatic, from 18 to 254 days depending on the person. Missing a single day did not materially affect the outcome. The '21 days' idea traces back to Maxwell Maltz's 1960 book Psycho-Cybernetics.\n\nPick one small thing. If you miss a day, come back tomorrow.\n\nA Daily Push film. Visuals: AI-generated animation. Voice: AI narrator. Music: Mixkit.\n\n#habits #selfimprovement #discipline #motivation #animation",
+  "tags": [
+    "66 days habit",
+    "how long to form a habit",
+    "21 day habit myth",
+    "self improvement",
+    "discipline",
+    "animated short film",
+    "motivation"
+  ],
+  "sources": [
+    "https://doi.org/10.1002/ejsp.674"
+  ],
+  "scenes": [
+    {
+      "narration": "Everyone told him it takes twenty one days to build a habit.",
+      "black": true
+    },
+    {
+      "narration": "Nobody told him that was a lie.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, wearing a grey hoodie, seen from behind standing at a rainy window at night looking out at the Bengaluru city lights"
+    },
+    {
+      "narration": "Aku was twenty four. He sold office software, all across Bengaluru.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, wearing a light blue formal shirt with an ID lanyard, on a phone call while sitting in an auto rickshaw stuck in heavy Bengaluru traffic, hazy afternoon light"
+    },
+    {
+      "narration": "Targets. Rejections. Traffic. Every single day.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, wearing a light blue formal shirt with an ID lanyard, standing outside a glass office building, looking down at his phone, disappointed, evening"
+    },
+    {
+      "narration": "And every night, the same promise. Tomorrow, I start running.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, wearing a light blue formal shirt with an ID lanyard, slumped tired on a sofa in a small apartment at night, new running shoes untouched on the floor, Kittu, his wife, a 24-year-old Indian woman with a long black braid, small bindi, wearing a mustard yellow kurta in the kitchen in the background"
+    },
+    {
+      "narration": "Same alarm. Same snooze.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, wearing a grey hoodie, lying in bed in the dim blue light before dawn, sleepily reaching for a glowing phone alarm on the bedside table"
+    },
+    {
+      "narration": "Day one felt amazing.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, wearing a grey hoodie, jogging happily on a quiet tree-lined Bengaluru street at sunrise, energetic and smiling",
+      "overlay": "DAY 1"
+    },
+    {
+      "narration": "Day five felt like work.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, wearing a grey hoodie, jogging slowly and tired on the same street in the evening, sweating, heavy breathing",
+      "overlay": "DAY 5"
+    },
+    {
+      "narration": "Day nine, he missed. Then he missed again. Then he stopped counting.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, wearing a light blue formal shirt with an ID lanyard, scrolling his phone on the sofa at night while the running shoes sit by the door, untouched",
+      "overlay": "DAY 9"
+    },
+    {
+      "narration": "He thought something was wrong with him. Twenty one days. That's all it was supposed to take.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, wearing a grey hoodie, sitting on the edge of his bed at night, head down, elbows on knees, lonely blue light"
+    },
+    {
+      "narration": "But that number never came from a habit study.",
+      "imagePrompt": "an old hardcover book lying on a wooden desk under a single warm desk lamp in a dark room, plain cover with no writing"
+    },
+    {
+      "narration": "It came from a nineteen sixty self help book. A surgeon's guess that people need at least about three weeks to adjust to a change.",
+      "imagePrompt": "a 1960s doctor's study with a vintage typewriter, old books and a window with soft evening light, nostalgic mood"
+    },
+    {
+      "narration": "Researchers at University College London actually measured it.",
+      "imagePrompt": "a modern university research room in London with scientists looking at line charts on large screens, cool daylight"
+    },
+    {
+      "narration": "They followed people building one small daily habit, like a glass of water with lunch, or a short walk, for twelve weeks.",
+      "imagePrompt": "different young adults at lunch drinking a glass of water and walking in a green park, warm friendly light, montage feel"
+    },
+    {
+      "narration": "On average, it took sixty six days for a habit to feel automatic.",
+      "imagePrompt": "dozens of paper calendar pages floating in a dark space, lit by a warm glow, dreamy and cinematic",
+      "big": "66"
+    },
+    {
+      "narration": "For some people, eighteen days. For others, more than two hundred.",
+      "imagePrompt": "a long winding road through green hills at dusk, stretching far into the distance"
+    },
+    {
+      "narration": "And the part nobody tells you. Missing one day didn't ruin it.",
+      "imagePrompt": "a paper wall calendar in a cosy room, most days crossed off in marker with one empty day among them, warm lamp light"
+    },
+    {
+      "narration": "So Aku stopped trying to become a new person in three weeks. He asked a smaller question.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, wearing a grey hoodie, sitting on a small apartment balcony at night with a cup of tea, thinking, next to Kittu, his wife, a 24-year-old Indian woman with a long black braid, small bindi, wearing a mustard yellow kurta, city lights behind"
+    },
+    {
+      "narration": "What can I do that's so small, I can't say no? Not a five K. Just shoes on. Ten minutes, every evening after work.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, wearing a grey hoodie, tying his running shoes at the apartment door while Kittu, his wife, a 24-year-old Indian woman with a long black braid, small bindi, wearing a mustard yellow kurta smiles and hands him a water bottle"
+    },
+    {
+      "narration": "Day twelve. Rain. He went anyway.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, wearing a grey hoodie, running alone in heavy rain at night under orange streetlights on a wet Bengaluru road, determined",
+      "overlay": "DAY 12"
+    },
+    {
+      "narration": "Day twenty three. He missed.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, wearing a light blue formal shirt with an ID lanyard, asleep on the sofa still in his work clothes, exhausted, lamp still on, late night",
+      "overlay": "DAY 23"
+    },
+    {
+      "narration": "Day twenty four. He came back. That was the whole secret.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, wearing a grey hoodie, soaked from rain, smiling as he steps into the apartment while Kittu, his wife, a 24-year-old Indian woman with a long black braid, small bindi, wearing a mustard yellow kurta smiles at him from the kitchen",
+      "overlay": "DAY 24"
+    },
+    {
+      "narration": "Day forty. Still not easy. But it wasn't a fight anymore.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, wearing a grey hoodie, running steadily and calmly along a lake path at dusk, relaxed face",
+      "overlay": "DAY 40"
+    },
+    {
+      "narration": "Day sixty six. He didn't decide to go. He was already lacing up.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, wearing a grey hoodie, lacing his running shoes at the door without thinking, laughing with Kittu, his wife, a 24-year-old Indian woman with a long black braid, small bindi, wearing a mustard yellow kurta, soft morning light",
+      "overlay": "DAY 66"
+    },
+    {
+      "narration": "Motivation didn't change his life. Coming back did.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, wearing a grey hoodie, running on an empty road at sunrise, golden light, wide shot, small figure in a big world"
+    },
+    {
+      "narration": "You're not behind. You're not broken. You're just on day nine of sixty six.",
+      "imagePrompt": "silhouettes of Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin and Kittu, his wife, a 24-year-old Indian woman with a long black braid, small bindi, wearing a mustard yellow kurta sitting together on a rooftop watching the sunrise over Bengaluru"
+    },
+    {
+      "narration": "Pick one small thing. And if you miss a day, come back tomorrow. Day one starts now.",
+      "black": true
+    }
+  ]
+}

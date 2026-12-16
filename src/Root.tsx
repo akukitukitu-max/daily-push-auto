@@ -7,6 +7,9 @@ import premiumSample from '../quizzes/premium-sample.json';
 import { GuessCountry, GCProps, gcDuration, GC_FPS } from './GuessCountry';
 import gcSample from '../quizzes/guess-country-sample.json';
 import { Story, StoryProps, storyDuration, ST_FPS } from './Story';
+import { Film, FilmProps, filmDuration, FILM_FPS } from './Film';
+
+const filmPlaceholder: FilmProps = { title: 'SAMPLE', scenes: [{ narration: 'Sample line.', image: 'gen/sample/s0.jpg', audio: 'gen/sample/s0.wav', duration: 2 }] };
 
 const storyPlaceholder: StoryProps = {
   series: 'SAMPLE',
@@ -17,6 +20,16 @@ const storyPlaceholder: StoryProps = {
 
 export const RemotionRoot: React.FC = () => (
   <>
+    <Composition
+      id="Film"
+      component={Film}
+      width={1920}
+      height={1080}
+      fps={FILM_FPS}
+      durationInFrames={filmDuration(filmPlaceholder)}
+      defaultProps={filmPlaceholder}
+      calculateMetadata={({ props }) => ({ durationInFrames: filmDuration(props as FilmProps) })}
+    />
     <Composition
       id="Story"
       component={Story}

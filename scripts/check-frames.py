@@ -13,7 +13,7 @@ for path in sys.argv[1:]:
                           '-f', 'rawvideo', '-pix_fmt', 'gray', '-'], capture_output=True, check=True).stdout
     frames = np.frombuffer(raw, np.uint8).reshape(-1, H, W).astype(int)
     bad = [i for i, f in enumerate(frames)
-           if np.abs(f[0:38] - f[38:76]).mean() < 2 and np.abs(f[38:76] - f[76:114]).mean() < 2]
+           if f.mean() > 14 and np.abs(f[0:38] - f[38:76]).mean() < 2 and np.abs(f[38:76] - f[76:114]).mean() < 2]
     vol = subprocess.run(['ffmpeg', '-hide_banner', '-i', path, '-af', 'volumedetect', '-f', 'null', '-'],
                          capture_output=True, text=True).stderr
     mean = float(re.search(r'mean_volume: (-?[\d.]+)', vol).group(1))
