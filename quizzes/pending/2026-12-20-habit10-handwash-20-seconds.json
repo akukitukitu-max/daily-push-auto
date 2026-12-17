@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-20-habit10-handwash-20-seconds",
+  "template": "story",
+  "aspect": "9:16",
+  "imageSuffix": ", semi-realistic 3D animated film still, soft cinematic lighting, vivid but natural colours, Bengaluru India. Vertical 9:16 frame, subject centred, no text, no letters, no numbers, no watermark, no logos.",
+  "series": "YOU'RE IGNORING THIS",
+  "day": 10,
+  "badge": "HABIT",
+  "voice": "Charon",
+  "voiceStyle": "warm, clear, confident Indian English narrator, brisk pace",
+  "hookTitle": "You wash TOO FAST",
+  "hookHi": "TOO FAST",
+  "cta": "FOLLOW FOR DAILY HABITS",
+  "grain": true,
+  "accent": "#5EC8FF",
+  "transitionShift": 0,
+  "music": "music/warm-862.mp3",
+  "musicStart": 2,
+  "musicVolume": 0.13,
+  "aiDisclosure": true,
+  "title": "You're washing your hands too fast 🧼 #shorts",
+  "description": "Habit #10 of The Daily Push: one small habit a day.\n\nSource: CDC: When and How to Wash Your Hands.\nGeneral information, not medical advice.\n\nVisuals: AI-generated animation. Voice: AI narrator. Music: Mixkit.\n\n#dailyhabits #selfimprovement #healthyhabits #shorts",
+  "tags": [
+    "daily habits",
+    "self improvement",
+    "healthy habits",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "Most people wash their hands for just a few seconds.",
+      "callout": "TOO FAST",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, quickly rinsing his hands at a sink for a moment, in a hurry"
+    },
+    {
+      "narration": "Health experts say scrub with soap for at least twenty seconds.",
+      "callout": "20 SECONDS",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, lathering soap thoroughly between fingers at a kitchen sink"
+    },
+    {
+      "narration": "Backs of hands, between fingers, under nails. That's what the twenty seconds is for.",
+      "callout": "EVERY SPOT",
+      "imagePrompt": "close-up of soapy hands scrubbing under the nails and between fingers"
+    },
+    {
+      "narration": "Habit number ten. Hum happy birthday twice.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, drying his hands with a towel and grinning at the camera"
+    }
+  ]
+}

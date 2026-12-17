@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-19-habit9-todo-list-before-sleep",
+  "template": "story",
+  "aspect": "9:16",
+  "imageSuffix": ", semi-realistic 3D animated film still, soft cinematic lighting, vivid but natural colours, Bengaluru India. Vertical 9:16 frame, subject centred, no text, no letters, no numbers, no watermark, no logos.",
+  "series": "NOBODY TOLD YOU THIS",
+  "day": 9,
+  "badge": "HABIT",
+  "voice": "Charon",
+  "voiceStyle": "warm, clear, confident Indian English narrator, brisk pace",
+  "hookTitle": "Can't SLEEP?",
+  "hookHi": "SLEEP",
+  "cta": "FOLLOW FOR DAILY HABITS",
+  "grain": true,
+  "accent": "#B794FF",
+  "transitionShift": 3,
+  "music": "music/light-1167.mp3",
+  "musicStart": 2,
+  "musicVolume": 0.13,
+  "aiDisclosure": true,
+  "title": "Can't sleep? Write THIS before bed 📝 #shorts",
+  "description": "Habit #9 of The Daily Push: one small habit a day.\n\nSource: Scullin et al., Journal of Experimental Psychology: General (2018).\nGeneral information, not medical advice.\n\nVisuals: AI-generated animation. Voice: AI narrator. Music: Mixkit.\n\n#dailyhabits #selfimprovement #healthyhabits #shorts",
+  "tags": [
+    "daily habits",
+    "self improvement",
+    "healthy habits",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "Can't sleep because your brain won't stop? Try this.",
+      "callout": "CAN'T SLEEP?",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, lying awake in bed at night, staring at the ceiling, worried"
+    },
+    {
+      "narration": "Before bed, spend five minutes writing tomorrow's to-do list.",
+      "callout": "TOMORROW'S LIST",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, sitting on his bed writing a list in a small notebook by lamp light"
+    },
+    {
+      "narration": "In one study, people who did this fell asleep faster than people who wrote about what they'd already done.",
+      "callout": "FELL ASLEEP FASTER",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, asleep peacefully with the notebook closed on the bedside table"
+    },
+    {
+      "narration": "Habit number nine. Empty your head onto paper.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, closing the notebook and switching off the lamp, relaxed smile"
+    }
+  ]
+}

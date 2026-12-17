@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-18-habit7-active-recall",
+  "template": "story",
+  "aspect": "9:16",
+  "imageSuffix": ", semi-realistic 3D animated film still, soft cinematic lighting, vivid but natural colours, Bengaluru India. Vertical 9:16 frame, subject centred, no text, no letters, no numbers, no watermark, no logos.",
+  "series": "NOBODY TOLD YOU THIS",
+  "day": 7,
+  "badge": "HABIT",
+  "voice": "Charon",
+  "voiceStyle": "warm, clear, confident Indian English narrator, brisk pace",
+  "hookTitle": "STOP re-reading",
+  "hookHi": "STOP",
+  "cta": "FOLLOW FOR DAILY HABITS",
+  "grain": true,
+  "accent": "#FFD166",
+  "transitionShift": 2,
+  "music": "music/light-1167.mp3",
+  "musicStart": 2,
+  "musicVolume": 0.13,
+  "aiDisclosure": true,
+  "title": "Stop re-reading your notes. Do this instead 📚 #shorts",
+  "description": "Habit #7 of The Daily Push: one small habit a day.\n\nSource: Dunlosky et al., Psychological Science in the Public Interest (2013).\nGeneral information, not medical advice.\n\nVisuals: AI-generated animation. Voice: AI narrator. Music: Mixkit.\n\n#dailyhabits #selfimprovement #healthyhabits #shorts",
+  "tags": [
+    "daily habits",
+    "self improvement",
+    "healthy habits",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "Stop re-reading your notes. It feels like studying, but it barely sticks.",
+      "callout": "STOP RE-READING",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, sleepily re-reading a thick notebook at night, bored"
+    },
+    {
+      "narration": "Close the book and test yourself instead.",
+      "callout": "TEST YOURSELF",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, closing his book and writing answers from memory on a blank sheet"
+    },
+    {
+      "narration": "A big review of study methods rated self-testing one of the most effective, and re-reading one of the weakest.",
+      "callout": "SELF-TESTING WINS",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, excited, checking his answers against the book, ticking them"
+    },
+    {
+      "narration": "Habit number seven. Read once, then quiz yourself.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, holding flashcards and smiling confidently"
+    }
+  ]
+}

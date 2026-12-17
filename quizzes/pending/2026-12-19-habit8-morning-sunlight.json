@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-19-habit8-morning-sunlight",
+  "template": "story",
+  "aspect": "9:16",
+  "imageSuffix": ", semi-realistic 3D animated film still, soft cinematic lighting, vivid but natural colours, Bengaluru India. Vertical 9:16 frame, subject centred, no text, no letters, no numbers, no watermark, no logos.",
+  "series": "YOU'RE IGNORING THIS",
+  "day": 8,
+  "badge": "HABIT",
+  "voice": "Charon",
+  "voiceStyle": "warm, clear, confident Indian English narrator, brisk pace",
+  "hookTitle": "Get SUNLIGHT first",
+  "hookHi": "SUNLIGHT",
+  "cta": "FOLLOW FOR DAILY HABITS",
+  "grain": true,
+  "accent": "#FFB45E",
+  "transitionShift": 1,
+  "music": "music/warm-862.mp3",
+  "musicStart": 2,
+  "musicVolume": 0.13,
+  "aiDisclosure": true,
+  "title": "Do this in the first hour after waking ☀️ #shorts",
+  "description": "Habit #8 of The Daily Push: one small habit a day.\n\nSource: NHS: Sleep and tiredness; Sleep Foundation: Light and sleep.\nGeneral information, not medical advice.\n\nVisuals: AI-generated animation. Voice: AI narrator. Music: Mixkit.\n\n#dailyhabits #selfimprovement #healthyhabits #shorts",
+  "tags": [
+    "daily habits",
+    "self improvement",
+    "healthy habits",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "Before you open your phone, get some daylight.",
+      "callout": "DAYLIGHT FIRST",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, stepping onto a balcony in the morning, squinting in soft sunlight, holding tea"
+    },
+    {
+      "narration": "Morning light helps set your body clock.",
+      "callout": "BODY CLOCK",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, stretching in warm morning sunlight on the balcony, Bengaluru rooftops behind"
+    },
+    {
+      "narration": "That can make it easier to feel awake now, and sleepy at night.",
+      "callout": "SLEEP BETTER",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, sleeping peacefully in bed at night, calm blue light"
+    },
+    {
+      "narration": "Habit number eight. Ten minutes of morning light, every day.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, walking outside on a sunny morning street, smiling"
+    }
+  ]
+}

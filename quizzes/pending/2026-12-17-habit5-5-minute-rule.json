@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-17-habit5-5-minute-rule",
+  "template": "story",
+  "aspect": "9:16",
+  "imageSuffix": ", semi-realistic 3D animated film still, soft cinematic lighting, vivid but natural colours, Bengaluru India. Vertical 9:16 frame, subject centred, no text, no letters, no numbers, no watermark, no logos.",
+  "series": "NOBODY TOLD YOU THIS",
+  "day": 5,
+  "badge": "HABIT",
+  "voice": "Charon",
+  "voiceStyle": "warm, clear, confident Indian English narrator, brisk pace",
+  "hookTitle": "Do it for 5 MINUTES",
+  "hookHi": "5 MINUTES",
+  "cta": "FOLLOW FOR DAILY HABITS",
+  "grain": true,
+  "accent": "#7CFFB2",
+  "transitionShift": 3,
+  "music": "music/light-1167.mp3",
+  "musicStart": 2,
+  "musicVolume": 0.13,
+  "aiDisclosure": true,
+  "title": "The 5-minute trick that beats procrastination ⏱️ #shorts",
+  "description": "Habit #5 of The Daily Push: one small habit a day.\n\nSource: Pychyl, Solving the Procrastination Puzzle (2013).\nGeneral information, not medical advice.\n\nVisuals: AI-generated animation. Voice: AI narrator. Music: Mixkit.\n\n#dailyhabits #selfimprovement #healthyhabits #shorts",
+  "tags": [
+    "daily habits",
+    "self improvement",
+    "healthy habits",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "Can't start? Promise yourself just five minutes.",
+      "callout": "5 MINUTES",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, sitting at a desk staring at a laptop, unmotivated, late evening"
+    },
+    {
+      "narration": "Starting is the hardest part. Once you begin, you usually keep going.",
+      "callout": "JUST START",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, typing focused on his laptop, warm desk lamp"
+    },
+    {
+      "narration": "And if you stop after five minutes? That still counts.",
+      "callout": "IT COUNTS",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, closing his laptop with a small satisfied smile"
+    },
+    {
+      "narration": "Habit number five. Pick one task, set five minutes, go.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, setting a phone timer and giving a thumbs up to the camera"
+    }
+  ]
+}

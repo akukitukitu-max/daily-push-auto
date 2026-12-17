@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-18-habit6-toothbrush-3-months",
+  "template": "story",
+  "aspect": "9:16",
+  "imageSuffix": ", semi-realistic 3D animated film still, soft cinematic lighting, vivid but natural colours, Bengaluru India. Vertical 9:16 frame, subject centred, no text, no letters, no numbers, no watermark, no logos.",
+  "series": "YOU'RE IGNORING THIS",
+  "day": 6,
+  "badge": "HABIT",
+  "voice": "Charon",
+  "voiceStyle": "warm, clear, confident Indian English narrator, brisk pace",
+  "hookTitle": "When did you CHANGE it?",
+  "hookHi": "CHANGE",
+  "cta": "FOLLOW FOR DAILY HABITS",
+  "grain": true,
+  "accent": "#5EC8FF",
+  "transitionShift": 0,
+  "music": "music/warm-862.mp3",
+  "musicStart": 2,
+  "musicVolume": 0.13,
+  "aiDisclosure": true,
+  "title": "When did you last change your toothbrush? 🪥 #shorts",
+  "description": "Habit #6 of The Daily Push: one small habit a day.\n\nSource: NHS: How to keep your teeth clean; American Dental Association.\nGeneral information, not medical advice.\n\nVisuals: AI-generated animation. Voice: AI narrator. Music: Mixkit.\n\n#dailyhabits #selfimprovement #healthyhabits #shorts",
+  "tags": [
+    "daily habits",
+    "self improvement",
+    "healthy habits",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "When did you last change your toothbrush? Be honest.",
+      "callout": "BE HONEST",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, holding up an old toothbrush with badly frayed bristles in a bathroom, raising an eyebrow"
+    },
+    {
+      "narration": "Worn, splayed bristles clean your teeth far less well.",
+      "callout": "WORN = WEAK",
+      "imagePrompt": "close-up of an old frayed toothbrush next to a brand new one on a bathroom shelf"
+    },
+    {
+      "narration": "Dentists say replace it every three months, or sooner if it's frayed.",
+      "callout": "EVERY 3 MONTHS",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, unwrapping a new toothbrush in the bathroom, smiling"
+    },
+    {
+      "narration": "Habit number six. Check yours tonight.",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, brushing his teeth and giving a thumbs up in the mirror"
+    }
+  ]
+}
