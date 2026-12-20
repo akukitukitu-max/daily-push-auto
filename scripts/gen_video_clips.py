@@ -40,40 +40,53 @@ def fetch_assets(src_id: str, out_dir: Path):
     return json.loads((out_dir / 'resolved.json').read_text())
 
 
+def _download(uri: str, out: Path):
+    import urllib.request
+    url = uri if 'alt=media' in uri else uri + ('&' if '?' in uri else '?') + 'alt=media'
+    for _ in range(40):
+        req = urllib.request.Request(url, headers={'x-goog-api-key': os.environ['GEMINI_API_KEY']})
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                body = r.read()
+            if len(body) > 10000:
+                out.write_bytes(body)
+                return
+        except Exception as e:  # noqa: BLE001
+            print(f'    waiting for file: {str(e)[:120]}', flush=True)
+        time.sleep(6)
+    raise RuntimeError('download never became ready')
+
+
 def make_clip(img: Path, prompt: str, seconds: int, out: Path):
+    """One paid generation per clip. Download problems never trigger a second generation."""
     import base64
     data = base64.b64encode(img.read_bytes()).decode()
     text = ('Use this picture as the exact first frame and keep the same character, clothes and place. '
             + prompt + STYLE + ' No background music. One continuous shot, no cuts.')
-    for attempt in range(3):
+    it = None
+    for attempt in range(2):
         try:
             it = client.interactions.create(
                 model=MODEL,
                 input=[{'type': 'image', 'data': data, 'mime_type': 'image/jpeg'},
                        {'type': 'text', 'text': text}],
                 response_format={'type': 'video', 'aspect_ratio': '9:16', 'resolution': '720p',
-                                 'duration': f'{seconds}s', 'delivery': 'uri'},
+                                 'duration': f'{seconds}s'},
             )
-            v = it.output_video
-            if v is None:
-                raise RuntimeError(f'no video returned: {str(it)[:300]}')
-            if getattr(v, 'data', None):
-                out.write_bytes(base64.b64decode(v.data))
-                return
-            name = v.uri.split('/')[-1]
-            for _ in range(120):
-                st = client.files.get(name=f'files/{name}').state.name
-                if st == 'ACTIVE':
-                    break
-                if st == 'FAILED':
-                    raise RuntimeError('file processing failed')
-                time.sleep(5)
-            client.files.download(file=v.uri, destination=str(out))
-            return
-        except Exception as e:  # noqa: BLE001
-            print(f'    attempt {attempt + 1} failed: {str(e)[:300]}', flush=True)
+            break
+        except Exception as e:  # noqa: BLE001  (request refused: nothing was made)
+            print(f'    request {attempt + 1} failed: {str(e)[:300]}', flush=True)
             time.sleep(15)
-    sys.exit(f'Could not make {out.name}')
+    if it is None:
+        sys.exit(f'Could not make {out.name}')
+    v = it.output_video
+    if v is None:
+        sys.exit(f'No video for {out.name}: {str(it)[:300]}')
+    if getattr(v, 'data', None):
+        out.write_bytes(base64.b64decode(v.data))
+    else:
+        print(f'    uri: {v.uri}', flush=True)
+        _download(v.uri, out)
 
 
 def main():
