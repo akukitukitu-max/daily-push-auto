@@ -50,7 +50,7 @@ export type StoryProps = {
 
 export const ST_FPS = 30;
 const PAD = 0.22; // seconds of air after each line
-const END_HOLD = 60; // frames: 2 s ending hold for the CTA
+const END_HOLD = 24; // frames: 2 s ending hold for the CTA
 const T = 8; // frames per transition
 export const sceneFrames = (s: StoryScene) => Math.round(((s.duration ?? 3) + PAD) * ST_FPS);
 export const storyDuration = (p: StoryProps) => p.scenes.reduce((a, s) => a + sceneFrames(s), 0) + END_HOLD;
@@ -114,16 +114,42 @@ const Captions: React.FC<{ text: string; seconds: number; timed?: { w: string; s
   );
 };
 
+const Dust: React.FC<{ seed: number }> = ({ seed }) => {
+  const f = useCurrentFrame();
+  const dots = Array.from({ length: 26 }, (_, k) => {
+    const r = Math.sin((k + 1) * 12.9898 + seed * 78.233) * 43758.5453;
+    const a = r - Math.floor(r);
+    const b = (Math.sin((k + 3) * 4.1 + seed) * 999) % 1;
+    const x = a * 1080 + Math.sin(f / 40 + k) * 30;
+    const y = ((Math.abs(b) * 1920 - f * (0.6 + a * 1.2)) % 1920 + 1920) % 1920;
+    const size = 3 + a * 7;
+    const op = 0.25 + 0.35 * (0.5 + 0.5 * Math.sin(f / 15 + k * 2));
+    return <div key={k} style={{ position: 'absolute', left: x, top: y, width: size, height: size, borderRadius: '50%', background: 'rgba(255,230,180,1)', opacity: op, filter: 'blur(1.5px)', boxShadow: '0 0 10px rgba(255,210,150,0.8)' }} />;
+  });
+  return <AbsoluteFill style={{ pointerEvents: 'none', mixBlendMode: 'screen' }}>{dots}</AbsoluteFill>;
+};
+
 const KenBurns: React.FC<{ src: string; frames: number; i: number }> = ({ src, frames, i }) => {
   const f = useCurrentFrame();
   const t = interpolate(f, [0, frames], [0, 1], { extrapolateRight: 'clamp' });
+  const e = t * t * (3 - 2 * t);
   const zoomIn = i % 2 === 0;
-  const s = zoomIn ? 1.08 + 0.14 * t : 1.22 - 0.14 * t;
-  const dx = (i % 3 === 0 ? -1 : i % 3 === 1 ? 1 : 0) * 30 * (t - 0.5);
-  const dy = (i % 2 === 0 ? 1 : -1) * 22 * (t - 0.5);
+  const s = zoomIn ? 1.13 + 0.17 * e : 1.3 - 0.17 * e;
+  const dir = i % 3 === 0 ? -1 : i % 3 === 1 ? 1 : 0;
+  const dx = dir * 50 * (e - 0.5);
+  const dy = (i % 2 === 0 ? 1 : -1) * 40 * (e - 0.5);
+  // handheld drift + breathing
+  const hx = Math.sin(f / 23 + i) * 6 + Math.sin(f / 9) * 2;
+  const hy = Math.cos(f / 29 + i) * 5;
+  const rot = Math.sin(f / 37 + i) * 0.3;
+  const breathe = 1 + Math.sin(f / 18) * 0.008;
+  // light sweep across the frame
+  const sweep = interpolate(f, [0, frames], [-600, 1700]);
   return (
     <AbsoluteFill style={{ overflow: 'hidden', background: '#000' }}>
-      <Img src={staticFile(src)} style={{ width: '100%', height: '100%', objectFit: 'cover', transform: `translate(${dx}px, ${dy}px) scale(${s})` }} />
+      <Img src={staticFile(src)} style={{ position: 'absolute', width: '100%', height: '100%', objectFit: 'cover', transform: `translate(${dx + hx}px, ${dy + hy}px) rotate(${rot}deg) scale(${s * breathe})` }} />
+      <div style={{ position: 'absolute', top: 0, bottom: 0, left: sweep, width: 380, background: 'linear-gradient(100deg, transparent, rgba(255,220,170,0.16), transparent)', transform: 'skewX(-14deg)', mixBlendMode: 'screen' }} />
+      <Dust seed={i + 1} />
     </AbsoluteFill>
   );
 };
@@ -167,7 +193,7 @@ const Hook: React.FC<{ title: string; hi?: string }> = ({ title, hi }) => {
   const his = new Set((hi ?? '').toUpperCase().split(/\s+/).filter(Boolean));
   const out = interpolate(f, [fps * 2.6, fps * 3.0], [1, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
   return (
-    <div style={{ position: 'absolute', top: 250, left: 60, right: 60, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 24px', opacity: out }}>
+    <div style={{ position: 'absolute', top: 178, left: 60, right: 60, display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '0 24px', opacity: out }}>
       {words.map((w, i) => {
         const sp = spring({ frame: f + 4 - i * 3, fps, config: { damping: 11, stiffness: 220 } });
         const isHi = his.has(w.toUpperCase().replace(/[^A-Z0-9']/g, ''));
@@ -227,12 +253,12 @@ const Callout: React.FC<{ text: string }> = ({ text }) => {
   const { fps } = useVideoConfig();
   const sp = spring({ frame: f - 2, fps, config: { damping: 13, stiffness: 230 } });
   return (
-    <div style={{ position: 'absolute', top: 690, width: '100%', display: 'flex', justifyContent: 'center' }}>
+    <div style={{ position: 'absolute', top: 1430, width: '100%', display: 'flex', justifyContent: 'center' }}>
       <div
         style={{
           fontFamily: sans,
           fontWeight: 900,
-          fontSize: Math.min(100, Math.floor(1500 / Math.max(text.length, 1))),
+          fontSize: 100,
           lineHeight: 1.05,
           color: '#111',
           textAlign: 'center',
@@ -266,18 +292,7 @@ const Grain: React.FC = () => {
   );
 };
 
-const presentation = (k: number) => {
-  switch ((k + SHIFT) % 4) {
-    case 0:
-      return slide({ direction: 'from-bottom' });
-    case 1:
-      return wipe({ direction: 'from-left' });
-    case 2:
-      return fade();
-    default:
-      return slide({ direction: 'from-right' });
-  }
-};
+const presentation = (_k: number) => fade();
 
 export const Story: React.FC<StoryProps> = (p) => {
   Y = p.accent ?? '#FFD400';

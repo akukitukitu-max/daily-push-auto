@@ -1,0 +1,48 @@
+{
+  "template": "story",
+  "aspect": "9:16",
+  "imageSuffix": ", semi-realistic 3D animated film still, soft cinematic lighting, vivid but natural colours, Bengaluru India. Vertical 9:16 frame, subject centred, no text, no letters, no numbers, no watermark, no logos.",
+  "badge": "HABIT",
+  "voice": "Charon",
+  "voiceStyle": "warm, clear, confident Indian English narrator, fast punchy pace",
+  "cta": "FOLLOW FOR DAILY HABITS",
+  "grain": true,
+  "musicStart": 2,
+  "musicVolume": 0.13,
+  "aiDisclosure": true,
+  "id": "2026-12-23-habit11-20-20-20-eyes",
+  "series": "YOU'RE IGNORING THIS",
+  "day": 11,
+  "hookTitle": "Your eyes blink HALF as much",
+  "hookHi": "HALF",
+  "accent": "#FF7A7A",
+  "transitionShift": 1,
+  "music": "music/warm-862.mp3",
+  "title": "Your eyes blink HALF as much on screens 👀 #shorts",
+  "description": "Habit #11 of The Daily Push: one small habit a day.\n\nSource: American Academy of Ophthalmology: Computers, Digital Devices and Eye Strain.\nGeneral information, not medical advice.\n\nVisuals: AI-generated animation. Voice: AI narrator. Music: Mixkit.\n\n#dailyhabits #studytips #healthyhabits #shorts",
+  "tags": [
+    "20 20 20 rule",
+    "eye strain",
+    "study tips",
+    "students",
+    "daily habits",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "On a screen, your eyes blink about half as much.",
+      "callout": "HALF THE BLINKS",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, staring hard at a laptop late at night in his room, tired dry eyes, screen glow on face"
+    },
+    {
+      "narration": "Don't stare for hours straight.",
+      "callout": "DON'T: STARE NONSTOP",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, rubbing his tired eyes at a desk full of books and a laptop, frustrated, night"
+    },
+    {
+      "narration": "Every 20 minutes, look 20 feet away, for 20 seconds.",
+      "callout": "DO: 20-20-20",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, relaxed, looking far out of an open window at Bengaluru trees and buildings, laptop behind him, soft evening light"
+    }
+  ]
+}
