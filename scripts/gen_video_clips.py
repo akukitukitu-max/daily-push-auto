@@ -24,15 +24,13 @@ client = genai.Client(http_options={'api_version': 'v1beta'})
 
 
 def pick_model():
-    names = [m.name.split('/')[-1] for m in client.models.list()]
-    veo = [n for n in names if n.startswith('veo')]
-    print('Veo models on this key:', veo, flush=True)
-    for want in ('veo-3.1-lite-generate-001', 'veo-3.1-lite-generate'):
-        if want in veo:
+    """Find a Veo 3.1 Lite id this key accepts, with a tiny 404-safe probe (no video is made)."""
+    for want in ('veo-3.1-lite-generate-001', 'veo-3.1-lite-generate', 'veo-3.1-lite-generate-002'):
+        try:
+            client.models.get(model=want)
             return want
-    lite = [n for n in veo if 'lite' in n and 'preview' not in n]
-    if lite:
-        return lite[0]
+        except Exception as e:  # noqa: BLE001
+            print(f'  {want}: {str(e)[:120]}', flush=True)
     sys.exit('No Veo 3.1 Lite model available; stopping instead of using a dearer model.')
 
 
