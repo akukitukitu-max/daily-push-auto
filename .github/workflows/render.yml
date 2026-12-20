@@ -56,6 +56,17 @@ jobs:
             echo "No Gemini stories pending"
           fi
 
+      - name: Real video clips (Gemini Veo, image-to-video)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINIAPIKEY }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if grep -lq '"videoPrompt"' quizzes/pending/*.json 2>/dev/null; then
+            pip install --quiet google-genai && python3 scripts/gen_video_clips.py
+          else
+            echo "No video-clip stories pending"
+          fi
+
       - name: Render pending quizzes
         run: node scripts/render-pending.mjs
 

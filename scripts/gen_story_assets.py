@@ -80,7 +80,7 @@ def make_voice(text: str, voice: str, style: str, out: Path) -> float:
 def main():
     files = sorted(PENDING.glob('*.json'))
     stories = [(f, json.loads(f.read_text())) for f in files]
-    stories = [(f, s) for f, s in stories if s.get('template') in ('story', 'film') and s.get('engine', 'gemini') == 'gemini']
+    stories = [(f, s) for f, s in stories if s.get('template') in ('story', 'film') and s.get('engine', 'gemini') == 'gemini' and not s.get('videoFrom')]
     if not stories:
         print('No pending stories.')
         return

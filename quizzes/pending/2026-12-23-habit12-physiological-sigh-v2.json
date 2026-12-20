@@ -1,0 +1,54 @@
+{
+  "template": "story",
+  "aspect": "9:16",
+  "imageSuffix": ", semi-realistic 3D animated film still, soft cinematic lighting, vivid but natural colours, Bengaluru India. Vertical 9:16 frame, subject centred, no text, no letters, no numbers, no watermark, no logos.",
+  "badge": "HABIT",
+  "voice": "Charon",
+  "voiceStyle": "warm, clear, confident Indian English narrator, fast punchy pace",
+  "cta": "FOLLOW FOR DAILY HABITS",
+  "grain": true,
+  "musicStart": 2,
+  "musicVolume": 0.13,
+  "aiDisclosure": true,
+  "id": "2026-12-23-habit12-physiological-sigh-v2",
+  "series": "NOBODY TOLD YOU THIS",
+  "day": 12,
+  "hookTitle": "Two inhales, ONE EXHALE",
+  "hookHi": "ONE EXHALE",
+  "accent": "#7CFFB2",
+  "transitionShift": 2,
+  "music": "music/light-1167.mp3",
+  "title": "Exam panic? Breathe like THIS 😮‍💨 #shorts",
+  "description": "Habit #12 of The Daily Push: one small habit a day.\n\nSource: Balban et al., Cell Reports Medicine (2023), Stanford Medicine.\nGeneral information, not medical advice.\n\nVisuals: AI-generated animation. Voice: AI narrator. Music: Mixkit.\n\n#dailyhabits #studytips #healthyhabits #shorts",
+  "tags": [
+    "exam stress",
+    "breathing technique",
+    "physiological sigh",
+    "students",
+    "daily habits",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "Heart racing before an exam?",
+      "callout": "EXAM PANIC?",
+      "videoPrompt": "The young man sits on a bench in a college corridor holding exam notes, nervous. His eyes dart around, he swallows, his fingers tighten on the papers and his chest rises with quick shallow breaths. Students walk past softly in the blurred background. Slow camera push-in toward his face."
+    },
+    {
+      "narration": "Two quick breaths in through your nose.",
+      "callout": "DO: 2 INHALES",
+      "videoPrompt": "The young man closes his eyes and takes two quick, sharp breaths in through his nose, one right after the other, his chest and shoulders lifting slightly twice, his hand resting on his chest. Close-up, camera almost still."
+    },
+    {
+      "narration": "Then one long, slow breath out.",
+      "callout": "1 LONG EXHALE",
+      "videoPrompt": "With eyes closed, the young man lets out one long, slow breath through slightly parted lips. His shoulders drop, his jaw and forehead relax, and his face softens into calm. Camera slowly pulls back."
+    },
+    {
+      "narration": "A Stanford study found five minutes a day of this lifted mood more than meditation.",
+      "callout": "STANFORD, 2023",
+      "videoPrompt": "The young man walks confidently down the bright college corridor toward the exam hall with a small smile, natural relaxed walking motion, other students in the background. Camera tracks backwards in front of him."
+    }
+  ],
+  "videoFrom": "2026-12-23-habit12-physiological-sigh"
+}
