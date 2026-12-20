@@ -258,7 +258,7 @@ const Callout: React.FC<{ text: string }> = ({ text }) => {
         style={{
           fontFamily: sans,
           fontWeight: 900,
-          fontSize: 100,
+          fontSize: Math.min(100, Math.floor(1400 / Math.max(1, text.length))),
           lineHeight: 1.05,
           color: '#111',
           textAlign: 'center',
