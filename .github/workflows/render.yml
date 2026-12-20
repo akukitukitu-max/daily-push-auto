@@ -62,7 +62,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if grep -lq '"videoPrompt"' quizzes/pending/*.json 2>/dev/null; then
-            pip install --quiet google-genai && python3 scripts/gen_video_clips.py
+            pip install --quiet -U "google-genai>=3.2.0" && python3 scripts/gen_video_clips.py
           else
             echo "No video-clip stories pending"
           fi
