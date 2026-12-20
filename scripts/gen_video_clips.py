@@ -25,6 +25,13 @@ client = genai.Client(http_options={'api_version': 'v1beta'})
 
 def pick_model():
     """Find a Veo 3.1 Lite id this key accepts, with a tiny 404-safe probe (no video is made)."""
+    for probe in ('veo-3.1-fast-generate-001', 'veo-3.1-fast-generate-preview', 'veo-3.1-generate-001',
+                  'veo-3.1-generate-preview', 'gemini-omni-1.2-flash', 'gemini-omni-flash', 'veo-3.0-fast-generate-001'):
+        try:
+            m = client.models.get(model=probe)
+            print(f'  AVAILABLE {probe}: {getattr(m, "display_name", "")}', flush=True)
+        except Exception as e:  # noqa: BLE001
+            print(f'  missing {probe}: {str(e)[:60]}', flush=True)
     for want in ('veo-3.1-lite-generate-001', 'veo-3.1-lite-generate', 'veo-3.1-lite-generate-002'):
         try:
             client.models.get(model=want)
