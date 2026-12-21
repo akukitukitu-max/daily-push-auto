@@ -125,12 +125,12 @@ def main():
             secs = min(15, max(3, int(need) + (need % 1 > 0)))
             clip = out_dir / f's{i}.mp4'
             print(f'  scene {i + 1}: {secs}s clip', flush=True)
-            make_clip(out_dir / f's{i}.jpg', sc['videoPrompt'], secs, clip, s.get('videoResolution', '720p'))
+            make_clip(out_dir / f's{i}.jpg', sc['videoPrompt'], secs, clip, s.get('videoResolution', '360p'))
             sc['clip'] = f"gen/{s['id']}/s{i}.mp4"
             sc['clipStart'] = 0
             total += secs
         (out_dir / 'resolved.json').write_text(json.dumps(s, ensure_ascii=False, indent=2))
-    rate = 0.023 if s.get('videoResolution') == '360p' else 0.07
+    rate = 0.07 if s.get('videoResolution') == '720p' else 0.023
     print(f'Video seconds generated: {total} (about ${total * rate:.2f})', flush=True)
 
 
