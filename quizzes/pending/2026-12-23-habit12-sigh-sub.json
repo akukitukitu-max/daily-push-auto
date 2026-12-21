@@ -1,0 +1,54 @@
+{
+  "template": "story",
+  "aspect": "9:16",
+  "imageSuffix": ", semi-realistic 3D animated film still, soft cinematic lighting, vivid but natural colours, Bengaluru India. Vertical 9:16 frame, subject centred, no text, no letters, no numbers, no watermark, no logos.",
+  "badge": "HABIT",
+  "voice": "Charon",
+  "voiceStyle": "warm, clear, confident Indian English narrator, fast punchy pace",
+  "cta": "SUBSCRIBE FOR DAILY HABITS",
+  "grain": true,
+  "musicStart": 2,
+  "musicVolume": 0.13,
+  "aiDisclosure": true,
+  "id": "2026-12-23-habit12-sigh-sub",
+  "series": "NOBODY TOLD YOU THIS",
+  "day": 12,
+  "hookTitle": "Two inhales, ONE EXHALE",
+  "hookHi": "ONE EXHALE",
+  "accent": "#7CFFB2",
+  "transitionShift": 2,
+  "music": "music/light-1167.mp3",
+  "title": "Exam panic? Breathe like THIS 😮‍💨 #shorts",
+  "description": "Habit #12 of The Daily Push: one small habit a day.\n\nSource: Balban et al., Cell Reports Medicine (2023), Stanford Medicine.\nGeneral information, not medical advice.\n\nVisuals: AI-generated animation. Voice: AI narrator. Music: Mixkit.\n\n#dailyhabits #studytips #healthyhabits #shorts",
+  "tags": [
+    "exam stress",
+    "breathing technique",
+    "physiological sigh",
+    "students",
+    "daily habits",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "Heart racing before an exam?",
+      "callout": "EXAM PANIC?"
+    },
+    {
+      "narration": "Two quick breaths in through your nose.",
+      "callout": "DO: 2 INHALES"
+    },
+    {
+      "narration": "Then one long, slow breath out.",
+      "callout": "1 LONG EXHALE"
+    },
+    {
+      "narration": "A Stanford study found five minutes a day of this lifted mood more than meditation.",
+      "callout": "STANFORD, 2023"
+    },
+    {
+      "narration": "Subscribe for one new habit every day.",
+      "callout": "SUBSCRIBE"
+    }
+  ],
+  "videoFrom": "2026-12-23-habit12-physiological-sigh-v2"
+}

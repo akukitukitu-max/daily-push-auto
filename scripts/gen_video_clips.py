@@ -94,6 +94,26 @@ def make_clip(img: Path, prompt: str, seconds: int, out: Path, res: str = '720p'
     raw.unlink()
 
 
+def add_scene(s: dict, i: int, out_dir: Path):
+    """A new spoken line at the end: fresh voice, picture = last frame of the scene before it."""
+    sys.path.insert(0, str(ROOT / 'scripts'))
+    from gen_story_assets import make_voice  # noqa: E402
+    sc, prev = s['scenes'][i], s['scenes'][i - 1]
+    wav = out_dir / f's{i}.wav'
+    sc['duration'] = round(make_voice(sc['narration'], s.get('voice', 'Charon'), s.get('voiceStyle', ''), wav), 3)
+    sc['audio'] = f"gen/{s['id']}/s{i}.wav"
+    img = out_dir / f's{i}.jpg'
+    if prev.get('clip'):
+        src = ROOT / 'public' / prev['clip']
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-sseof', '-0.15', '-i', str(src), '-frames:v', '1',
+                        '-q:v', '2', str(img)], check=True)
+    else:
+        img.write_bytes((ROOT / 'public' / prev['image']).read_bytes())
+    sc['image'] = f"gen/{s['id']}/s{i}.jpg"
+    sc.pop('clip', None)
+    print(f'  added scene {i + 1}: {sc["duration"]:.2f}s', flush=True)
+
+
 def main():
     stories = []
     for f in sorted(PENDING.glob('*.json')):
@@ -110,12 +130,15 @@ def main():
         out_dir.mkdir(parents=True, exist_ok=True)
         if s.get('videoFrom'):
             old = fetch_assets(s['videoFrom'], out_dir)
+            n_old = len(old['scenes'])
             for sc, o in zip(s['scenes'], old['scenes']):
                 for k in ('image', 'audio', 'duration', 'clip'):
                     if k in o:
                         sc[k] = o[k].replace(old['id'], s['id']) if isinstance(o[k], str) else o[k]
                 if 'clip' in o:
                     sc.setdefault('clipStart', o.get('clipStart', 0))
+            for i in range(n_old, len(s['scenes'])):
+                add_scene(s, i, out_dir)
         else:
             s = json.loads((out_dir / 'resolved.json').read_text())
         for i, sc in enumerate(s['scenes']):

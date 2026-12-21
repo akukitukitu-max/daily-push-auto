@@ -61,7 +61,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINIAPIKEY }}
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if grep -lq '"videoPrompt"' quizzes/pending/*.json 2>/dev/null; then
+          if grep -lqE '"(videoPrompt|videoFrom)"' quizzes/pending/*.json 2>/dev/null; then
             command -v ffmpeg >/dev/null || sudo apt-get install -y -qq ffmpeg
             pip install --quiet -U "google-genai>=3.2.0" && python3 scripts/gen_video_clips.py
           else
