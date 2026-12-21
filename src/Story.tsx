@@ -233,12 +233,12 @@ const Cta: React.FC<{ text: string }> = ({ text }) => {
         style={{
           fontFamily: sans,
           fontWeight: 900,
-          fontSize: 64,
+          fontSize: Math.min(64, Math.floor(1200 / Math.max(1, text.length))),
           color: '#111',
           background: Y,
           padding: '22px 48px',
           borderRadius: 999,
-          transform: `scale(${sp * pulse})`,
+          transform: `scale(${Math.min(sp, 1.06) * pulse})`,
           boxShadow: '0 16px 50px rgba(0,0,0,0.5)',
         }}
       >
