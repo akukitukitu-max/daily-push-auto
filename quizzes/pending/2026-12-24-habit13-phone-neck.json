@@ -1,0 +1,58 @@
+{
+  "template": "story",
+  "aspect": "9:16",
+  "imageSuffix": ", semi-realistic 3D animated film still, soft cinematic lighting, vivid but natural colours, Bengaluru India. Vertical 9:16 frame, subject centred, no text, no letters, no numbers, no watermark, no logos.",
+  "badge": "HABIT",
+  "voice": "Charon",
+  "voiceStyle": "warm, clear, confident Indian English narrator, fast punchy pace",
+  "cta": "FOLLOW FOR DAILY HABITS",
+  "grain": true,
+  "musicStart": 2,
+  "musicVolume": 0.13,
+  "aiDisclosure": true,
+  "id": "2026-12-24-habit13-phone-neck",
+  "series": "YOU'RE IGNORING THIS",
+  "day": 13,
+  "hookTitle": "Your neck carries 27 KG",
+  "hookHi": "27 KG",
+  "accent": "#FFD166",
+  "transitionShift": 3,
+  "music": "music/cinematic-615.mp3",
+  "videoResolution": "360p",
+  "title": "You're doing this RIGHT NOW 📱 #shorts",
+  "description": "Habit #13 of The Daily Push: one small habit a day.\n\nSource: Hansraj, Surgical Technology International (2014): \"Assessment of stresses in the cervical spine caused by posture and position of the head\".\nGeneral information, not medical advice.\n\nVisuals: AI-generated animation. Voice: AI narrator. Music: Mixkit.\n\n#dailyhabits #posture #healthyhabits #shorts",
+  "tags": [
+    "phone posture",
+    "text neck",
+    "neck pain",
+    "students",
+    "daily habits",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "You're looking down at your phone right now, aren't you?",
+      "callout": "RIGHT NOW?",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, sitting in a Bengaluru metro train seat, hunched forward, head bent far down over his phone, scrolling",
+      "videoPrompt": "The young man sits hunched in a moving metro train, head bent far down, thumb scrolling his phone screen. The train sways gently and city lights pass the window behind him. Slow camera push-in."
+    },
+    {
+      "narration": "At this angle, your neck carries about 27 kilos.",
+      "callout": "27 KG ON YOUR NECK",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, side view, head bent down at a steep angle over his phone in the metro, neck strained",
+      "videoPrompt": "Side view. The young man, head bent steeply down at his phone, winces and slowly rubs the back of his stiff neck with one hand. Camera holds steady."
+    },
+    {
+      "narration": "Do this instead: lift your phone to eye level.",
+      "callout": "DO: PHONE AT EYE LEVEL",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, sitting upright in the metro, holding his phone up at eye level, straight back, relaxed shoulders",
+      "videoPrompt": "The young man straightens his back, rolls his shoulders once, and raises his phone up to eye level, now looking straight ahead at it with a relaxed posture. Camera slowly pulls back."
+    },
+    {
+      "narration": "Your neck will thank you.",
+      "callout": "NECK SAVED",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, walking out of a Bengaluru metro station, standing tall, gently stretching his neck, smiling",
+      "videoPrompt": "The young man walks out of the metro station standing tall, gently tilts his head side to side to stretch his neck, then smiles. Camera tracks backwards in front of him."
+    }
+  ]
+}

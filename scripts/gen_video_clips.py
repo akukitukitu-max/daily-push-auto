@@ -57,7 +57,7 @@ def _download(uri: str, out: Path):
     raise RuntimeError('download never became ready')
 
 
-def make_clip(img: Path, prompt: str, seconds: int, out: Path):
+def make_clip(img: Path, prompt: str, seconds: int, out: Path, res: str = '720p'):
     """One paid generation per clip. Download problems never trigger a second generation."""
     import base64
     data = base64.b64encode(img.read_bytes()).decode()
@@ -70,7 +70,7 @@ def make_clip(img: Path, prompt: str, seconds: int, out: Path):
                 model=MODEL,
                 input=[{'type': 'image', 'data': data, 'mime_type': 'image/jpeg'},
                        {'type': 'text', 'text': text}],
-                response_format={'type': 'video', 'aspect_ratio': '9:16', 'resolution': '720p',
+                response_format={'type': 'video', 'aspect_ratio': '9:16', 'resolution': res,
                                  'duration': f'{seconds}s'},
             )
             break
@@ -82,11 +82,16 @@ def make_clip(img: Path, prompt: str, seconds: int, out: Path):
     v = it.output_video
     if v is None:
         sys.exit(f'No video for {out.name}: {str(it)[:300]}')
+    raw = out.with_suffix('.raw.mp4')
     if getattr(v, 'data', None):
-        out.write_bytes(base64.b64decode(v.data))
+        raw.write_bytes(base64.b64decode(v.data))
     else:
         print(f'    uri: {v.uri}', flush=True)
-        _download(v.uri, out)
+        _download(v.uri, raw)
+    vf = 'scale=1080:1920:flags=lanczos,unsharp=5:5:0.9:5:5:0.0,eq=contrast=1.03:saturation=1.05'
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(raw), '-vf', vf, '-an', '-c:v', 'libx264',
+                    '-crf', '16', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', str(out)], check=True)
+    raw.unlink()
 
 
 def main():
@@ -113,16 +118,17 @@ def main():
         for i, sc in enumerate(s['scenes']):
             if not sc.get('videoPrompt'):
                 continue
-            need = sc['duration'] + 0.6
+            need = sc['duration'] + 0.35
             secs = min(15, max(3, int(need) + (need % 1 > 0)))
             clip = out_dir / f's{i}.mp4'
             print(f'  scene {i + 1}: {secs}s clip', flush=True)
-            make_clip(out_dir / f's{i}.jpg', sc['videoPrompt'], secs, clip)
+            make_clip(out_dir / f's{i}.jpg', sc['videoPrompt'], secs, clip, s.get('videoResolution', '720p'))
             sc['clip'] = f"gen/{s['id']}/s{i}.mp4"
             sc['clipStart'] = 0
             total += secs
         (out_dir / 'resolved.json').write_text(json.dumps(s, ensure_ascii=False, indent=2))
-    print(f'Veo seconds generated: {total} (about ${total * 0.07:.2f} at 720p)', flush=True)
+    rate = 0.023 if s.get('videoResolution') == '360p' else 0.07
+    print(f'Video seconds generated: {total} (about ${total * rate:.2f})', flush=True)
 
 
 if __name__ == '__main__':
