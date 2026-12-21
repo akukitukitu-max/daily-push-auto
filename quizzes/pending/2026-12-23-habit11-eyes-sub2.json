@@ -1,0 +1,49 @@
+{
+  "template": "story",
+  "aspect": "9:16",
+  "imageSuffix": ", semi-realistic 3D animated film still, soft cinematic lighting, vivid but natural colours, Bengaluru India. Vertical 9:16 frame, subject centred, no text, no letters, no numbers, no watermark, no logos.",
+  "badge": "HABIT",
+  "voice": "Charon",
+  "voiceStyle": "warm, clear, confident Indian English narrator, fast punchy pace",
+  "cta": "SUBSCRIBE FOR DAILY HABITS",
+  "grain": true,
+  "musicStart": 2,
+  "musicVolume": 0.13,
+  "aiDisclosure": true,
+  "id": "2026-12-23-habit11-eyes-sub2",
+  "series": "YOU'RE IGNORING THIS",
+  "day": 11,
+  "hookTitle": "Your eyes blink HALF as much",
+  "hookHi": "HALF",
+  "accent": "#FF7A7A",
+  "transitionShift": 1,
+  "music": "music/warm-862.mp3",
+  "title": "Your eyes blink HALF as much on screens 👀 #shorts",
+  "description": "Habit #11 of The Daily Push: one small habit a day.\n\nSource: American Academy of Ophthalmology: Computers, Digital Devices and Eye Strain.\nGeneral information, not medical advice.\n\nVisuals: AI-generated animation. Voice: AI narrator. Music: Mixkit.\n\n#dailyhabits #studytips #healthyhabits #shorts",
+  "tags": [
+    "20 20 20 rule",
+    "eye strain",
+    "study tips",
+    "students",
+    "daily habits",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "On a screen, your eyes blink about half as much.",
+      "callout": "HALF THE BLINKS"
+    },
+    {
+      "narration": "Don't stare for hours straight.",
+      "callout": "DON'T STARE"
+    },
+    {
+      "narration": "Every 20 minutes, look 20 feet away, for 20 seconds.",
+      "callout": "DO: 20-20-20"
+    },
+    {
+      "narration": "Subscribe for one new habit every day."
+    }
+  ],
+  "videoFrom": "2026-12-23-habit11-eyes-sub"
+}

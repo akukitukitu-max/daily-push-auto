@@ -1,0 +1,55 @@
+{
+  "template": "story",
+  "aspect": "9:16",
+  "imageSuffix": ", semi-realistic 3D animated film still, soft cinematic lighting, vivid but natural colours, Bengaluru India. Vertical 9:16 frame, subject centred, no text, no letters, no numbers, no watermark, no logos.",
+  "badge": "HABIT",
+  "voice": "Charon",
+  "voiceStyle": "warm, clear, confident Indian English narrator, fast punchy pace",
+  "cta": "SUBSCRIBE FOR DAILY HABITS",
+  "grain": true,
+  "musicStart": 2,
+  "musicVolume": 0.13,
+  "aiDisclosure": true,
+  "id": "2026-12-24-habit13-neck-sub2",
+  "series": "YOU'RE IGNORING THIS",
+  "day": 13,
+  "hookTitle": "Your neck carries 27 KG",
+  "hookHi": "27 KG",
+  "accent": "#FFD166",
+  "transitionShift": 3,
+  "music": "music/cinematic-615.mp3",
+  "videoResolution": "360p",
+  "title": "You're doing this RIGHT NOW 📱 #shorts",
+  "description": "Habit #13 of The Daily Push: one small habit a day.\n\nSource: Hansraj, Surgical Technology International (2014): \"Assessment of stresses in the cervical spine caused by posture and position of the head\".\nGeneral information, not medical advice.\n\nVisuals: AI-generated animation. Voice: AI narrator. Music: Mixkit.\n\n#dailyhabits #posture #healthyhabits #shorts",
+  "tags": [
+    "phone posture",
+    "text neck",
+    "neck pain",
+    "students",
+    "daily habits",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "You're looking down at your phone right now, aren't you?",
+      "callout": "RIGHT NOW?"
+    },
+    {
+      "narration": "At this angle, your neck carries about 27 kilos.",
+      "callout": "27 KG ON YOUR NECK"
+    },
+    {
+      "narration": "Do this instead: lift your phone to eye level.",
+      "callout": "DO: PHONE AT EYE LEVEL"
+    },
+    {
+      "narration": "Your neck will thank you.",
+      "callout": "NECK SAVED",
+      "clipStart": 0.5
+    },
+    {
+      "narration": "Subscribe for one new habit every day."
+    }
+  ],
+  "videoFrom": "2026-12-24-habit13-neck-sub"
+}
