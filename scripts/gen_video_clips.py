@@ -111,13 +111,16 @@ def main():
         if s.get('videoFrom'):
             old = fetch_assets(s['videoFrom'], out_dir)
             for sc, o in zip(s['scenes'], old['scenes']):
-                for k in ('image', 'audio', 'duration'):
-                    sc[k] = o[k].replace(old['id'], s['id']) if isinstance(o[k], str) else o[k]
+                for k in ('image', 'audio', 'duration', 'clip'):
+                    if k in o:
+                        sc[k] = o[k].replace(old['id'], s['id']) if isinstance(o[k], str) else o[k]
+                if 'clip' in o:
+                    sc.setdefault('clipStart', o.get('clipStart', 0))
         else:
             s = json.loads((out_dir / 'resolved.json').read_text())
         for i, sc in enumerate(s['scenes']):
-            if not sc.get('videoPrompt'):
-                continue
+            if not sc.get('videoPrompt') or sc.get('clip'):
+                continue  # no prompt, or a clip already made earlier (reused, not paid again)
             need = sc['duration'] + 0.35
             secs = min(15, max(3, int(need) + (need % 1 > 0)))
             clip = out_dir / f's{i}.mp4'
