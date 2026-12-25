@@ -1,0 +1,60 @@
+{
+  "template": "story",
+  "aspect": "9:16",
+  "imageSuffix": ", semi-realistic 3D animated film still, soft cinematic lighting, vivid but natural colours, Bengaluru India. Vertical 9:16 frame, subject centred, no text, no letters, no numbers, no watermark, no logos.",
+  "badge": "HABIT",
+  "voice": "Charon",
+  "voiceStyle": "urgent, warm, clear Indian English narrator, fast punchy pace, starts speaking immediately",
+  "grain": true,
+  "musicStart": 2,
+  "musicVolume": 0.13,
+  "aiDisclosure": true,
+  "series": "NOBODY TOLD YOU THIS",
+  "transitionShift": 2,
+  "music": "music/light-1167.mp3",
+  "id": "2026-12-26-habit01-cotton-buds",
+  "cta": "SUBSCRIBE FOR DAILY HABITS",
+  "day": 1,
+  "hookTitle": "Cotton buds? STOP",
+  "hookHi": "STOP",
+  "accent": "#FFD166",
+  "videoResolution": "360p",
+  "title": "Why ENT doctors say STOP using cotton buds 👂 #shorts",
+  "description": "Habit #1 of The Daily Push Habits: one small habit a day.\n\nSource: American Academy of Otolaryngology–Head and Neck Surgery, Clinical Practice Guideline: Earwax (Cerumen Impaction), 2017 update.\nGeneral information, not medical advice. Ear pain, blockage or hearing loss? See a doctor.\n\nVisuals: AI-generated animation. Voice: AI narrator. Music: Mixkit.\n\n#earcare #healthyhabits #students #dailyhabits #shorts",
+  "tags": [
+    "cotton buds",
+    "ear cleaning",
+    "earwax",
+    "ear care",
+    "healthy habits",
+    "students",
+    "daily habits",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "Stop! Cotton buds push earwax deeper.",
+      "callout": "STOP!",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, standing in a bright bathroom holding a cotton bud right next to his ear, frozen mid-motion with wide surprised eyes, close-up of face and hand",
+      "videoPrompt": "The young man quickly lifts the cotton bud toward his ear, then suddenly freezes mid-motion, his eyes go wide in shock and he pulls the bud away from his ear. Fast energetic motion from the very first frame, quick camera push-in toward his face."
+    },
+    {
+      "narration": "Your ears clean themselves. Chewing and talking move wax out.",
+      "callout": "EARS SELF-CLEAN",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, sitting at a college canteen table laughing and chewing food while talking with friends, side profile showing his ear clearly, warm daylight",
+      "videoPrompt": "The young man chews his food and talks happily with friends at the canteen table, his jaw moving naturally as he laughs. Gentle slow camera move around him."
+    },
+    {
+      "narration": "Just wipe the outer ear with a towel after a bath.",
+      "callout": "DO: WIPE OUTSIDE",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, after a shower in a bright bathroom, gently wiping only the outside of his ear with a soft white towel, calm relaxed face, hair slightly wet",
+      "videoPrompt": "The young man gently wipes the outside of his ear with a soft white towel in small slow movements, calm and relaxed, then lowers the towel and smiles. Camera almost still, slight push-in."
+    },
+    {
+      "narration": "Pain or blocked? See a doctor. Subscribe for one new habit daily.",
+      "callout": "ENT GUIDELINE",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, walking confidently out of a modern Bengaluru apartment building in morning light, small smile, backpack on one shoulder",
+      "videoPrompt": "The young man walks confidently toward the camera out of the apartment building with a small smile and natural relaxed walking motion, morning light. Camera tracks backwards in front of him."
+    }
+  ]
+}
