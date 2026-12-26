@@ -1,0 +1,60 @@
+{
+  "template": "story",
+  "aspect": "9:16",
+  "imageSuffix": ", semi-realistic 3D animated film still, soft cinematic lighting, vivid but natural colours, Bengaluru India. Vertical 9:16 frame, subject centred, no text, no letters, no numbers, no watermark, no logos.",
+  "badge": "HABIT",
+  "voice": "Charon",
+  "voiceStyle": "urgent, warm, clear Indian English narrator, fast punchy pace, starts speaking immediately",
+  "grain": true,
+  "musicStart": 2,
+  "musicVolume": 0.13,
+  "aiDisclosure": true,
+  "series": "NOBODY TOLD YOU THIS",
+  "transitionShift": 2,
+  "music": "music/light-1167.mp3",
+  "id": "2026-12-27-habit02-topper-sleep",
+  "cta": "SUBSCRIBE FOR DAILY HABITS",
+  "day": 2,
+  "hookTitle": "TOPPER vs AVERAGE",
+  "hookHi": "TOPPER",
+  "accent": "#7CC8FF",
+  "videoResolution": "360p",
+  "title": "Topper vs Average student: night before exam 😴📚 #shorts",
+  "description": "Habit #2 of The Daily Push Habits: one small habit a day.\n\nSource: Yoo, Hu, Gujar, Jolesz & Walker, Nature Neuroscience (2007): one night of sleep deprivation reduced the brain's ability to form new memories by about 40%.\nGeneral information, not medical advice.\n\nVisuals: AI-generated animation. Voice: AI narrator. Music: Mixkit.\n\n#boardexam #studytips #examtips #students #dailyhabits #shorts",
+  "tags": [
+    "topper vs average",
+    "night before exam",
+    "study tips",
+    "board exam",
+    "all nighter",
+    "sleep and memory",
+    "students",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "Night before the exam. Average student studies till 3 AM.",
+      "callout": "AVERAGE: 3 AM",
+      "imagePrompt": "his college friend, a 21-year-old Indian student, chubby, curly hair, round glasses, blue t-shirt, slumped at a messy study desk at 3 AM, red tired eyes, empty energy drink cans, piles of open books, harsh desk lamp, dark room, wall clock showing 3",
+      "videoPrompt": "The tired student rubs his red eyes, yawns hugely and slaps his own cheeks to stay awake, then grabs another energy drink can. Fast motion from the first frame, quick camera push-in."
+    },
+    {
+      "narration": "Topper revises once and sleeps by eleven.",
+      "callout": "TOPPER: SLEEPS",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, calmly closing a notebook at a neat study desk at night, warm lamp, phone face-down, bed ready behind him, relaxed small smile",
+      "videoPrompt": "The young man closes his notebook with a satisfied nod, switches off the desk lamp and lies down in bed, pulling the blanket up. Smooth calm motion, slight camera pull-back."
+    },
+    {
+      "narration": "One sleepless night cuts new learning by about forty percent.",
+      "callout": "-40% LEARNING",
+      "imagePrompt": "his college friend, a 21-year-old Indian student, chubby, curly hair, round glasses, blue t-shirt, sitting in a bright college exam hall staring blankly at the question paper, confused, pen frozen, other students writing around him",
+      "videoPrompt": "The student stares at the question paper, blinks slowly, scratches his head in confusion and looks around in panic while others write. Camera slowly pushes in on his face."
+    },
+    {
+      "narration": "Sleep is part of studying. Subscribe for daily habits.",
+      "callout": "SLEEP = REVISION",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, in the same bright exam hall writing fast and confidently on his answer sheet, focused small smile, morning light",
+      "videoPrompt": "The young man writes quickly and confidently, then looks up, smiles and taps his pen on the desk as he finishes a page. Gentle camera move toward him."
+    }
+  ]
+}
