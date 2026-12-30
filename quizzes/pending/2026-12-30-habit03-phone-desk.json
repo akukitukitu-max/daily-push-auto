@@ -1,0 +1,60 @@
+{
+  "template": "story",
+  "aspect": "9:16",
+  "imageSuffix": ", semi-realistic 3D animated film still, soft cinematic lighting, vivid but natural colours, Bengaluru India. Vertical 9:16 frame, subject centred, no text, no letters, no numbers, no watermark, no logos.",
+  "badge": "HABIT",
+  "voice": "Charon",
+  "voiceStyle": "urgent, warm, clear Indian English narrator, fast punchy pace, starts speaking immediately",
+  "grain": true,
+  "musicStart": 2,
+  "musicVolume": 0.13,
+  "aiDisclosure": true,
+  "series": "NOBODY TOLD YOU THIS",
+  "transitionShift": 2,
+  "music": "music/light-1167.mp3",
+  "id": "2026-12-30-habit03-phone-desk",
+  "cta": "SUBSCRIBE FOR DAILY HABITS",
+  "day": 3,
+  "hookTitle": "TOPPER vs AVERAGE: PHONE",
+  "hookHi": "PHONE",
+  "accent": "#FF9F6B",
+  "videoResolution": "360p",
+  "title": "Topper vs Average: where's your phone while studying? 📵 #shorts",
+  "description": "Habit #3 of The Daily Push Habits: one small habit a day.\n\nSource: Ward, Duke, Gneezy & Bos, Journal of the Association for Consumer Research (2017), 'Brain Drain': students with their phone in another room scored better on attention and memory tests than those with it on the desk, even face-down and silent.\nGeneral information.\n\nVisuals: AI-generated animation. Voice: AI narrator. Music: Mixkit.\n\n#studytips #boardexam #focus #students #dailyhabits #shorts",
+  "tags": [
+    "topper vs average",
+    "phone while studying",
+    "study focus",
+    "brain drain study",
+    "board exam",
+    "study tips",
+    "students",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "Average student keeps the phone on the desk, face down.",
+      "callout": "AVERAGE: PHONE ON DESK",
+      "imagePrompt": "his college friend, a 21-year-old Indian student, chubby, curly hair, round glasses, blue t-shirt, studying at a cluttered desk at night with his phone lying face-down right next to his open book, he is glancing at it instead of the book, desk lamp",
+      "videoPrompt": "The student keeps glancing at the face-down phone, flips it over to check it, sighs and puts it back, then stares at the book unfocused. Fast motion from the first frame, quick camera push-in."
+    },
+    {
+      "narration": "Topper leaves it in another room.",
+      "callout": "TOPPER: OTHER ROOM",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, walking out of his study room holding his phone, about to place it on a shelf in the hallway, calm determined face, warm evening light",
+      "videoPrompt": "The young man places his phone on a hallway shelf, turns around and walks back into his study room with a small confident smile. Smooth natural walking motion, camera follows him."
+    },
+    {
+      "narration": "A study found students scored better when the phone was out of the room.",
+      "callout": "BRAIN DRAIN, 2017",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, sitting at a neat study desk writing quickly and focused in his notebook, no phone anywhere on the desk, warm desk lamp, books stacked neatly",
+      "videoPrompt": "The young man writes fast and focused in his notebook, flips a page and keeps writing, fully absorbed. Gentle slow camera push-in."
+    },
+    {
+      "narration": "Out of sight, out of mind. Subscribe for daily habits.",
+      "callout": "PHONE OUT = FOCUS IN",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, leaning back from his desk with a satisfied smile, closing a finished notebook, evening light through the window",
+      "videoPrompt": "The young man closes his finished notebook, leans back and stretches with a satisfied smile. Calm motion, slight camera pull-back."
+    }
+  ]
+}
