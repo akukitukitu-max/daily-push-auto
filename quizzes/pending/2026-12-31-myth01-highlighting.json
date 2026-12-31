@@ -1,0 +1,58 @@
+{
+  "template": "story",
+  "aspect": "9:16",
+  "imageSuffix": ", semi-realistic 3D animated film still, soft cinematic lighting, vivid but natural colours, Bengaluru India. Vertical 9:16 frame, subject centred, no text, no letters, no numbers, no watermark, no logos.",
+  "voice": "Kore",
+  "voiceStyle": "bright, confident young Indian woman, quick and playful, starts speaking immediately",
+  "grain": false,
+  "musicStart": 2,
+  "musicVolume": 0.12,
+  "aiDisclosure": true,
+  "series": "MYTH vs FACT",
+  "transitionShift": 2,
+  "music": "music/trap-404.mp3",
+  "id": "2026-12-31-myth01-highlighting",
+  "cta": "FOLLOW FOR MYTH vs FACT",
+  "hookTitle": "HIGHLIGHTING = STUDYING?",
+  "hookHi": "STUDYING?",
+  "accent": "#FF4D5E",
+  "videoResolution": "360p",
+  "title": "Myth: highlighting helps you remember ❌ (it doesn't) #shorts",
+  "description": "Myth vs Fact on The Daily Push Habits.\n\nSource: Dunlosky, Rawson, Marsh, Nathan & Willingham (2013), 'Improving Students' Learning With Effective Learning Techniques', Psychological Science in the Public Interest: highlighting and re-reading were rated low utility; practice testing (recall) was rated high utility.\n\nVisuals: AI-generated animation. Voice: AI narrator. Music: Mixkit.\n\n#studytips #mythvsfact #boardexam #students #shorts",
+  "tags": [
+    "myth vs fact",
+    "highlighting notes",
+    "study tips",
+    "active recall",
+    "board exam",
+    "students",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "Myth: highlighting your notes helps you remember.",
+      "callout": "MYTH ❌",
+      "imagePrompt": "Meera-style student: a 20-year-old Indian woman, long black hair in a loose ponytail, small gold earrings, mustard yellow kurta, sitting cross-legged on her hostel bed surrounded by notes completely covered in bright neon highlighter, proudly highlighting another full page, fairy lights on the wall, cosy evening",
+      "videoPrompt": "The young woman quickly drags a neon highlighter across a whole page, then another line, and holds up the glowing page proudly with a big grin. Fast lively motion from the first frame, quick camera push-in."
+    },
+    {
+      "narration": "Fact: a big review of study methods rated highlighting low value.",
+      "callout": "FACT ✅ LOW VALUE",
+      "imagePrompt": "Meera-style student: a 20-year-old Indian woman, long black hair in a loose ponytail, small gold earrings, mustard yellow kurta, staring at her completely highlighted notes in confusion the next morning, frowning, scratching her head, bright daylight in the hostel room",
+      "videoPrompt": "The young woman stares at her highlighted page, frowns, flips it over and back, then shakes her head in confusion as if she remembers nothing. Camera slowly pushes in."
+    },
+    {
+      "narration": "Do this instead. Close the book and write what you remember.",
+      "callout": "DO THIS INSTEAD",
+      "imagePrompt": "Meera-style student: a 20-year-old Indian woman, long black hair in a loose ponytail, small gold earrings, mustard yellow kurta, at a library table, book closed in front of her, writing fast from memory on a blank page, focused determined face, warm library light",
+      "videoPrompt": "The young woman shuts the book with a firm tap, then writes quickly on a blank page from memory, pausing once to think before writing again. Gentle camera move toward her."
+    },
+    {
+      "narration": "Then check what you missed. Follow for more myth versus fact.",
+      "callout": "RECALL > HIGHLIGHT",
+      "imagePrompt": "Meera-style student: a 20-year-old Indian woman, long black hair in a loose ponytail, small gold earrings, mustard yellow kurta, comparing her handwritten page with the open book and ticking items with a red pen, smiling and confident, library background",
+      "videoPrompt": "The young woman ticks lines on her page with a red pen while checking the book, then looks up and smiles confidently. Calm motion, slight camera pull-back."
+    }
+  ],
+  "day": 0
+}
