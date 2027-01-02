@@ -1,0 +1,119 @@
+{
+  "template": "story",
+  "aspect": "9:16",
+  "imageSuffix": ", semi-realistic 3D animated film still, soft cinematic lighting, vivid but natural colours, Bengaluru India. Vertical 9:16 frame, subject centred, no text, no letters, no numbers, no watermark, no logos.",
+  "voice": "Puck",
+  "voiceStyle": "upbeat, playful young Indian male quiz host, quick energetic pace, starts speaking immediately",
+  "grain": false,
+  "musicStart": 2,
+  "musicVolume": 0.11,
+  "aiDisclosure": true,
+  "series": "GREEN FLAG or RED FLAG",
+  "transitionShift": 2,
+  "music": "music/warm-862.mp3",
+  "id": "2027-01-03-flags01-studynight-v2",
+  "cta": "HOW MANY 🔴 ARE YOU? COMMENT",
+  "hookTitle": "STUDY NIGHT: 🟢 or 🔴?",
+  "hookHi": "🟢 or 🔴?",
+  "accent": "#34D17A",
+  "videoResolution": "360p",
+  "title": "Study night: Green flag or Red flag? 🟢🔴 #shorts",
+  "description": "Green Flag or Red Flag on The Daily Push Habits.\n\nSources:\n• Caffeine can stay in your body for hours (US FDA, 'Spilling the Beans: How Much Caffeine is Too Much?').\n• Phone in another room = better focus: Ward et al. (2017), Journal of the Association for Consumer Research.\n• Re-reading is low value, self-testing high value: Dunlosky et al. (2013), Psychological Science in the Public Interest.\n• Sleep helps the brain keep what you learned: Walker & Stickgold, Annual Review of Psychology (2006).\nGeneral information, not medical advice.\n\nVisuals: AI-generated animation. Voices: AI. Music: Mixkit.\n\n#studytips #greenflag #redflag #boardexam #students #shorts",
+  "tags": [
+    "green flag red flag",
+    "study habits",
+    "study tips",
+    "board exam",
+    "late night study",
+    "students",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "lines": [
+        {
+          "voice": "Kore",
+          "style": "bright, teasing, playful young Indian woman asking quick questions like a game show host",
+          "text": "Study night. Green flag or red flag?"
+        },
+        {
+          "voice": "Charon",
+          "style": "confident, warm young Indian man giving quick punchy verdicts",
+          "text": "Let's go."
+        }
+      ],
+      "callout": "🟢 or 🔴 ?",
+      "imagePrompt": "Kittu, a 23-year-old Indian woman, shoulder-length wavy black hair, small black bindi, teal kurti, and Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, sitting side by side on a hostel room bed with books around them, she holds up a green card and a red card like a game show, he grins, fairy lights, evening",
+      "videoPrompt": "The young woman playfully waves a green card and a red card at the young man, he laughs and rubs his hands together, ready for the game. Energetic motion from the first frame, quick push-in."
+    },
+    {
+      "lines": [
+        {
+          "voice": "Kore",
+          "style": "bright, teasing, playful young Indian woman asking quick questions like a game show host",
+          "text": "Chai at ten PM to stay awake?"
+        },
+        {
+          "voice": "Charon",
+          "style": "confident, warm young Indian man giving quick punchy verdicts",
+          "text": "Red flag. Caffeine stays in your body for hours."
+        }
+      ],
+      "callout": "🔴 CHAI AT 10 PM",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, at a study desk late at night sipping a cup of masala chai, wide awake with tired red eyes, wall clock showing 10, desk lamp",
+      "videoPrompt": "The young man sips chai, then stares wide-eyed at the ceiling while lying awake, clearly unable to sleep. Quick cut-like motion, camera push-in."
+    },
+    {
+      "lines": [
+        {
+          "voice": "Kore",
+          "style": "bright, teasing, playful young Indian woman asking quick questions like a game show host",
+          "text": "Phone in another room?"
+        },
+        {
+          "voice": "Charon",
+          "style": "confident, warm young Indian man giving quick punchy verdicts",
+          "text": "Green flag. Your focus goes up."
+        }
+      ],
+      "callout": "🟢 PHONE AWAY",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, single moment: sitting at his study desk writing focused in a notebook, his phone nowhere on the desk, warm evening light from a window, one continuous scene, not a split image, no panels",
+      "videoPrompt": "The young man writes quickly and focused in his notebook, flips a page and keeps going with a small satisfied nod. Smooth motion, slow push-in."
+    },
+    {
+      "lines": [
+        {
+          "voice": "Kore",
+          "style": "bright, teasing, playful young Indian woman asking quick questions like a game show host",
+          "text": "Reading your notes five times?"
+        },
+        {
+          "voice": "Charon",
+          "style": "confident, warm young Indian man giving quick punchy verdicts",
+          "text": "Red flag. Close the book and test yourself."
+        }
+      ],
+      "callout": "🔴 RE-READING",
+      "imagePrompt": "Kittu, a 23-year-old Indian woman, shoulder-length wavy black hair, small black bindi, teal kurti, sitting upright at a bright study desk in daytime holding open notes, looking bored and unimpressed, coffee mug beside her",
+      "videoPrompt": "The young woman turns the same page of her notes back and forth, rolls her eyes in boredom, then shuts the notebook with a smile. Camera slowly pushes in."
+    },
+    {
+      "lines": [
+        {
+          "voice": "Kore",
+          "style": "bright, teasing, playful young Indian woman asking quick questions like a game show host",
+          "text": "Sleeping early before the exam?"
+        },
+        {
+          "voice": "Charon",
+          "style": "confident, warm young Indian man giving quick punchy verdicts",
+          "text": "Biggest green flag. Sleep saves what you learned. How many reds are you?"
+        }
+      ],
+      "callout": "🟢 SLEEP = MARKS",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, single moment: walking into a bright college exam hall in the morning with a confident smile, rows of desks behind him, one continuous scene, not a split image, no panels",
+      "videoPrompt": "The young man walks confidently toward the camera into the exam hall, smiles and gives a thumbs up. Natural walking motion, camera tracks backwards."
+    }
+  ],
+  "day": 0
+}
