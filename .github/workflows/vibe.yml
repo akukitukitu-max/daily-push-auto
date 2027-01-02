@@ -1,0 +1,37 @@
+name: Render vibe reel
+
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: vibe/<id>.json
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  vibe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-montserrat
+          pip install --quiet -U "google-genai>=3.2.0"
+          bash scripts/fetch-assets.sh
+      - name: Render
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINIAPIKEY }}
+        run: python3 scripts/gen_vibe.py "${{ inputs.file }}"
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          id=$(basename "${{ inputs.file }}" .json)
+          gh release create "vibe-$id" out/$id.mp4 out/$id-nomusic.mp4 public/gen/$id/frame.jpg --title "$id" --notes "Vibe reel $id" || \
+          gh release upload "vibe-$id" out/$id.mp4 out/$id-nomusic.mp4 public/gen/$id/frame.jpg --clobber
