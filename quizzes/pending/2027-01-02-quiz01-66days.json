@@ -1,0 +1,58 @@
+{
+  "template": "story",
+  "aspect": "9:16",
+  "imageSuffix": ", semi-realistic 3D animated film still, soft cinematic lighting, vivid but natural colours, Bengaluru India. Vertical 9:16 frame, subject centred, no text, no letters, no numbers, no watermark, no logos.",
+  "voice": "Puck",
+  "voiceStyle": "upbeat, playful young Indian male quiz host, quick energetic pace, starts speaking immediately",
+  "grain": true,
+  "musicStart": 2,
+  "musicVolume": 0.12,
+  "aiDisclosure": true,
+  "series": "3-SECOND QUIZ",
+  "transitionShift": 2,
+  "music": "music/cinematic-615.mp3",
+  "id": "2027-01-02-quiz01-66days",
+  "cta": "COMMENT YOUR ANSWER",
+  "hookTitle": "ANSWER IN 3 SECONDS",
+  "hookHi": "3 SECONDS",
+  "accent": "#3EE6C8",
+  "videoResolution": "360p",
+  "title": "3-second quiz: how long does a habit REALLY take? ⏱️ #shorts",
+  "description": "3-Second Quiz on The Daily Push Habits.\n\nSource: Lally, van Jaarsveld, Potts & Wardle (2010), 'How are habits formed', European Journal of Social Psychology: on average 66 days for a new habit to become automatic (range 18 to 254 days).\n\nVisuals: AI-generated animation. Voice: AI narrator. Music: Mixkit.\n\n#habits #quiz #studytips #students #selfimprovement #shorts",
+  "tags": [
+    "habit quiz",
+    "how long to form a habit",
+    "66 days habit",
+    "21 day myth",
+    "self improvement",
+    "students",
+    "shorts"
+  ],
+  "scenes": [
+    {
+      "narration": "Quick quiz! How long does a new habit take? Twenty-one, sixty-six, or seven days?",
+      "callout": "A) 21  B) 66  C) 7",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, backpack, standing inside a crowded Bengaluru Namma Metro coach holding the handrail, looking up thoughtfully with a curious expression, morning commuters around, bright daylight through windows",
+      "videoPrompt": "The young man sways slightly with the moving metro, taps his chin and narrows his eyes as he thinks hard, other passengers move gently in the background. Lively motion from the first frame, quick push-in."
+    },
+    {
+      "narration": "Three, two, one.",
+      "callout": "3… 2… 1…",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, backpack, close-up inside the metro checking his wristwatch with a nervous grin, motion blur of the city outside the window",
+      "videoPrompt": "The young man glances quickly at his wristwatch, then back up, biting his lip with a nervous grin. Fast snappy camera push-in."
+    },
+    {
+      "narration": "It's B. On average, sixty-six days, not twenty-one.",
+      "callout": "B) 66 DAYS ✅",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, backpack, inside the metro, eyes wide in surprise, mouth open, hand on his head, fellow passengers blurred behind",
+      "videoPrompt": "The young man's eyes go wide, he puts a hand on his head in surprise and laughs in disbelief. Quick energetic motion, camera pulls back slightly."
+    },
+    {
+      "narration": "So don't quit on day twenty-two. Comment your answer!",
+      "callout": "DON'T QUIT ON DAY 22",
+      "imagePrompt": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, backpack, stepping out of the metro station onto a sunny Bengaluru street, confident smile, giving a thumbs up",
+      "videoPrompt": "The young man walks out of the metro station toward the camera with a confident smile and gives a thumbs up. Natural walking motion, camera tracks backwards."
+    }
+  ],
+  "day": 0
+}
