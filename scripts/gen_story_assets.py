@@ -77,6 +77,21 @@ def make_voice(text: str, voice: str, style: str, out: Path) -> float:
         return w.getnframes() / float(w.getframerate())
 
 
+def join_wavs(parts, out: Path, gap: float) -> float:
+    frames, params = [], None
+    for p in parts:
+        with wave.open(str(p)) as w:
+            if params is None:
+                params = w.getparams()
+            frames.append(w.readframes(w.getnframes()))
+    silence = b'\x00' * int(params.framerate * gap) * params.sampwidth * params.nchannels
+    with wave.open(str(out), 'wb') as w:
+        w.setparams(params)
+        w.writeframes(silence.join(frames))
+    with wave.open(str(out)) as w:
+        return w.getnframes() / float(w.getframerate())
+
+
 def main():
     files = sorted(PENDING.glob('*.json'))
     stories = [(f, json.loads(f.read_text())) for f in files]
@@ -96,7 +111,17 @@ def main():
             if sc.get('imagePrompt'):
                 make_image(sc['imagePrompt'], img, s.get('aspect', '9:16'), s.get('imageSuffix', ''))
                 sc['image'] = f"gen/{s['id']}/s{i}.jpg"
-            sc['duration'] = round(make_voice(sc['narration'], voice, style, wav), 3)
+            if sc.get('lines'):
+                # dialogue: each line in its own voice, joined with a short gap
+                parts = []
+                for j, ln in enumerate(sc['lines']):
+                    part = out_dir / f's{i}_{j}.wav'
+                    make_voice(ln['text'], ln.get('voice', voice), ln.get('style', style), part)
+                    parts.append(part)
+                sc['duration'] = round(join_wavs(parts, wav, 0.15), 3)
+                sc.setdefault('narration', ' '.join(ln['text'] for ln in sc['lines']))
+            else:
+                sc['duration'] = round(make_voice(sc['narration'], sc.get('voice', voice), style, wav), 3)
             sc['audio'] = f"gen/{s['id']}/s{i}.wav"
             print(f'  scene {i + 1}: {sc["duration"]:.2f}s', flush=True)
         (out_dir / 'resolved.json').write_text(json.dumps(s, ensure_ascii=False, indent=2))
