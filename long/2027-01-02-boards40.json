@@ -1,0 +1,149 @@
+{
+  "id": "2027-01-02-boards40",
+  "title": "Boards in 40 Days? Follow This Exact Plan (Backed by Science)",
+  "voice": "Charon",
+  "voiceStyle": "calm, confident, warm Indian English teacher speaking to students, clear and steady pace, encouraging",
+  "music": "public/music/warm-862.mp3",
+  "imageSuffix": ", semi-realistic 3D animated film still, soft cinematic lighting, warm natural colours, India. Horizontal 16:9 wide frame, subject on the right third leaving empty space on the left, no text, no letters, no numbers, no watermark, no logos.",
+  "sections": [
+    {
+      "tag": "40 DAYS LEFT",
+      "title": "Boards in 40 days. One plan.",
+      "countdown": true,
+      "image": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, sitting at a messy study desk at night surrounded by piles of books and a wall calendar, looking stressed",
+      "cards": [
+        "x Re-reading notes",
+        "x Last-night panic",
+        "+ A week-by-week plan"
+      ],
+      "lines": [
+        "Forty days. That's roughly all that's left before your board exams begin.",
+        "Most students will spend them re-reading notes, and panicking on the last night.",
+        "In the next five minutes, you'll get a week-by-week plan built on what memory research actually shows.",
+        "And stay till the end. The exam-morning trick takes two minutes and calms your nerves."
+      ]
+    },
+    {
+      "tag": "THE 3 RULES",
+      "title": "Test. Space. Sleep.",
+      "image": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, at a neat desk writing from memory on a blank page with the textbook closed, warm lamp light, focused",
+      "cards": [
+        "1  Test yourself, don't re-read",
+        "2  Space it out over days",
+        "3  Protect your sleep"
+      ],
+      "lines": [
+        "Three rules power this entire plan.",
+        "Rule one: test yourself, don't re-read. In a big review of ten popular study methods, practice testing came out near the very top, and re-reading near the bottom.",
+        "Rule two: space it out. Revising a chapter a few times over several days beats cramming it in one sitting.",
+        "Rule three: protect your sleep. Sleep is when your brain saves what you studied."
+      ],
+      "source": "Dunlosky et al. (2013); Roediger & Karpicke (2006); Walker & Stickgold (2006)"
+    },
+    {
+      "tag": "PHASE 1 · DAYS 40 → 26",
+      "title": "Map it. First pass.",
+      "image": "Kittu, a 23-year-old Indian woman, shoulder-length wavy black hair, small black bindi, teal kurti, sitting at a study table marking a chapter list with green, yellow and red pens, bright daylight, organised",
+      "cards": [
+        "One sheet per subject",
+        "Green = confident · Yellow = shaky · Red = scared",
+        "After each chapter: 5-minute blank-page test",
+        "Revise again: +3 days, +7 days"
+      ],
+      "lines": [
+        "Phase one. Days forty to twenty-six. Map it, and do your first pass.",
+        "On day one of the plan, take one sheet per subject and list every chapter.",
+        "Mark each chapter green, yellow or red. Green means you're confident. Red means you're scared of it.",
+        "For the next two weeks, finish one full pass of your red and yellow chapters first.",
+        "After every chapter, close the book and write down everything you remember for five minutes. That blank page shows you what you really know.",
+        "Then put that chapter back on your calendar, three days later, and again seven days later."
+      ]
+    },
+    {
+      "tag": "PHASE 2 · DAYS 25 → 11",
+      "title": "Papers, not pages.",
+      "image": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, solving a printed exam sample paper at a desk with a stopwatch beside him, focused, afternoon light",
+      "cards": [
+        "Full sample paper every alternate day",
+        "Timer on. Pen and paper.",
+        "Mistakes notebook",
+        "Mix subjects in one day"
+      ],
+      "lines": [
+        "Phase two. Days twenty-five to eleven. Papers, not pages.",
+        "Now you switch from learning to performing.",
+        "Every alternate day, solve one full sample paper with a timer. On paper, not on your phone. CBSE puts its official sample papers on its academic website.",
+        "Keep a mistakes notebook. Every wrong answer goes in, with the correct method next to it.",
+        "And mix your subjects within a day. Maths, then science, then maths again. It feels harder, but it trains you to pick the right method, just like the real exam."
+      ],
+      "source": "CBSE sample question papers (cbseacademic.nic.in); Rohrer & Taylor (2007)"
+    },
+    {
+      "tag": "PHASE 3 · DAYS 10 → 2",
+      "title": "Sprint and simulate.",
+      "image": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, in a quiet room taking a mock exam at a single desk, wall clock showing half past ten in the morning, calm and serious",
+      "cards": [
+        "No new big chapters",
+        "Revise from mistakes notebook + 1-page summaries",
+        "2 full mock exams at 10:30 AM",
+        "Sleep and wake at exam-day times"
+      ],
+      "lines": [
+        "Phase three. The last ten days. Sprint and simulate.",
+        "No new big chapters now. Revise from your mistakes notebook and your one-page summaries.",
+        "Take at least two full mock exams starting at ten thirty in the morning, the same time your board papers begin.",
+        "And start sleeping and waking at exam-day times now, not the night before."
+      ]
+    },
+    {
+      "tag": "THE NIGHT BEFORE",
+      "title": "Light revision. Bed on time.",
+      "image": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, sleeping peacefully in bed at night with a neat one-page summary sheet on the bedside table, soft moonlight",
+      "cards": [
+        "Only your summary sheets",
+        "No all-nighter",
+        "One sleepless night: about 40% less new learning"
+      ],
+      "lines": [
+        "The night before the exam.",
+        "Light revision of your summary sheets only. Then bed, on time.",
+        "An all-nighter costs you more than it gives. In one sleep study, a single night without sleep cut the brain's ability to store new information by about forty percent."
+      ],
+      "source": "Yoo et al. (2007), Nature Neuroscience"
+    },
+    {
+      "tag": "EXAM MORNING",
+      "title": "The 2-minute calm trick.",
+      "image": "Kittu, a 23-year-old Indian woman, shoulder-length wavy black hair, small black bindi, teal kurti, sitting on a bench outside an exam hall in the morning, eyes closed, taking a slow calm breath, holding a small notebook",
+      "cards": [
+        "Write your worries down: 2 minutes",
+        "Physiological sigh: in, in, out",
+        "Repeat 3 times. Walk in."
+      ],
+      "lines": [
+        "Exam morning. The panic kicks in. Do two things.",
+        "First, take two minutes and write down exactly what you're worried about. In a study published in the journal Science, students who wrote about their worries before a test did better than students who didn't.",
+        "Second, the physiological sigh. Two short breaths in through your nose, then one long breath out. Do it three times.",
+        "Then walk in."
+      ],
+      "source": "Ramirez & Beilock (2011), Science; Balban et al. (2023), Cell Reports Medicine"
+    },
+    {
+      "tag": "YOUR DAILY CHECKLIST",
+      "title": "Screenshot this.",
+      "image": "Aku, a 24-year-old Indian man, slim, short messy black hair, light stubble, warm brown skin, grey hoodie, and Kittu, a 23-year-old Indian woman, shoulder-length wavy black hair, small black bindi, teal kurti, smiling confidently outside a school exam centre in the morning sun",
+      "cards": [
+        "[] 1 new or red chapter",
+        "[] 1 blank-page test",
+        "[] 1 spaced revision",
+        "[] Sleep on time"
+      ],
+      "lines": [
+        "So here's your daily checklist. One new or red chapter. One blank-page test. One spaced revision. And sleep on time.",
+        "Screenshot it now.",
+        "And tell me in the comments: how many days are left for your first paper?",
+        "Subscribe to The Daily Push Habits, and I'll post a weekly check-in until your boards are done. All the best."
+      ]
+    }
+  ]
+}

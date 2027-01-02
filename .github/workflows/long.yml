@@ -1,0 +1,38 @@
+name: Render long video
+
+on:
+  workflow_dispatch:
+    inputs:
+      file:
+        description: long/<id>.json
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  long:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-montserrat
+          pip install --quiet -U "google-genai>=3.2.0" pillow numpy opencv-python-headless
+          bash scripts/fetch-assets.sh
+      - name: Render
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY || secrets.GEMINIAPIKEY }}
+        run: python3 scripts/gen_long.py "${{ inputs.file }}"
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          id=$(basename "${{ inputs.file }}" .json)
+          (cd public/gen/$id && zip -qr ../../../out/$id-assets.zip .)
+          gh release create "long-$id" out/$id.mp4 out/$id-thumb.jpg out/$id-assets.zip --title "$id" --notes "Long video $id" || \
+          gh release upload "long-$id" out/$id.mp4 out/$id-thumb.jpg out/$id-assets.zip --clobber
