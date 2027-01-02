@@ -78,7 +78,8 @@ def make_clip(img: Path, prompt: str, seconds: int, out: Path, res: str = '720p'
             print(f'    request {attempt + 1} failed: {str(e)[:300]}', flush=True)
             time.sleep(15)
     if it is None:
-        sys.exit(f'Could not make {out.name}')
+        print(f'    giving up on {out.name}: this scene keeps its still picture', flush=True)
+        return False
     v = it.output_video
     if v is None:
         sys.exit(f'No video for {out.name}: {str(it)[:300]}')
@@ -92,6 +93,7 @@ def make_clip(img: Path, prompt: str, seconds: int, out: Path, res: str = '720p'
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', str(raw), '-vf', vf, '-an', '-c:v', 'libx264',
                     '-crf', '16', '-preset', 'veryfast', '-pix_fmt', 'yuv420p', str(out)], check=True)
     raw.unlink()
+    return True
 
 
 def add_scene(s: dict, i: int, out_dir: Path):
@@ -148,7 +150,8 @@ def main():
             secs = min(15, max(3, int(need) + (need % 1 > 0)))
             clip = out_dir / f's{i}.mp4'
             print(f'  scene {i + 1}: {secs}s clip', flush=True)
-            make_clip(out_dir / f's{i}.jpg', sc['videoPrompt'], secs, clip, s.get('videoResolution', '360p'))
+            if not make_clip(out_dir / f's{i}.jpg', sc['videoPrompt'], secs, clip, s.get('videoResolution', '360p')):
+                continue
             sc['clip'] = f"gen/{s['id']}/s{i}.mp4"
             sc['clipStart'] = 0
             total += secs
